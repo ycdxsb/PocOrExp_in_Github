@@ -32,6 +32,8 @@
 
 - [https://github.com/lochiiconnectivity/vulnupnp](https://github.com/lochiiconnectivity/vulnupnp) : ![starts](https://img.shields.io/github/stars/lochiiconnectivity/vulnupnp.svg) ![forks](https://img.shields.io/github/forks/lochiiconnectivity/vulnupnp.svg)
 
+- [https://github.com/T4EY4NN/upnp-cve-2012-lab](https://github.com/T4EY4NN/upnp-cve-2012-lab) : ![starts](https://img.shields.io/github/stars/T4EY4NN/upnp-cve-2012-lab.svg) ![forks](https://img.shields.io/github/forks/T4EY4NN/upnp-cve-2012-lab.svg)
+
 - [https://github.com/hmrumman777-beep/NetAudit-IoT](https://github.com/hmrumman777-beep/NetAudit-IoT) : ![starts](https://img.shields.io/github/stars/hmrumman777-beep/NetAudit-IoT.svg) ![forks](https://img.shields.io/github/forks/hmrumman777-beep/NetAudit-IoT.svg)
 
 ## CVE-2012-5613
@@ -183,6 +185,8 @@
 - [https://github.com/SincIDK/CVE-2012-2982-Exploit-Script](https://github.com/SincIDK/CVE-2012-2982-Exploit-Script) : ![starts](https://img.shields.io/github/stars/SincIDK/CVE-2012-2982-Exploit-Script.svg) ![forks](https://img.shields.io/github/forks/SincIDK/CVE-2012-2982-Exploit-Script.svg)
 
 - [https://github.com/SieGer05/CVE-2012-2982-Webmin-Exploit](https://github.com/SieGer05/CVE-2012-2982-Webmin-Exploit) : ![starts](https://img.shields.io/github/stars/SieGer05/CVE-2012-2982-Webmin-Exploit.svg) ![forks](https://img.shields.io/github/forks/SieGer05/CVE-2012-2982-Webmin-Exploit.svg)
+
+- [https://github.com/YunesMa/CVE-2012-2982-PoC](https://github.com/YunesMa/CVE-2012-2982-PoC) : ![starts](https://img.shields.io/github/stars/YunesMa/CVE-2012-2982-PoC.svg) ![forks](https://img.shields.io/github/forks/YunesMa/CVE-2012-2982-PoC.svg)
 
 - [https://github.com/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-](https://github.com/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-) : ![starts](https://img.shields.io/github/stars/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-.svg) ![forks](https://img.shields.io/github/forks/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-.svg)
 
