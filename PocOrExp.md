@@ -115823,6 +115823,11 @@ This issue affects Apache HTTP Server 2.4.54 and earlier.
 
 - [https://github.com/adenkiewicz/CVE-2006-3592](https://github.com/adenkiewicz/CVE-2006-3592) : ![starts](https://img.shields.io/github/stars/adenkiewicz/CVE-2006-3592.svg) ![forks](https://img.shields.io/github/forks/adenkiewicz/CVE-2006-3592.svg)
 
+## CVE-2006-3464
+ TIFF library (libtiff) before 3.8.2 allows context-dependent attackers to pass numeric range checks and possibly execute code, and trigger assert errors, via large offset values in a TIFF directory that lead to an integer overflow and other unspecified vectors involving "unchecked arithmetic operations".
+
+- [https://github.com/vitural2904/libtiff-cve-2006-3464](https://github.com/vitural2904/libtiff-cve-2006-3464) : ![starts](https://img.shields.io/github/stars/vitural2904/libtiff-cve-2006-3464.svg) ![forks](https://img.shields.io/github/forks/vitural2904/libtiff-cve-2006-3464.svg)
+
 ## CVE-2006-3392
  Webmin before 1.290 and Usermin before 1.220 calls the simplify_path function before decoding HTML, which allows remote attackers to read arbitrary files, as demonstrated using "..%01" sequences, which bypass the removal of "../" sequences before bytes such as "%01" are removed from the filename.  NOTE: This is a different issue than CVE-2006-3274.
 
