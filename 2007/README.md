@@ -14,11 +14,6 @@
 
 - [https://github.com/alt3kx/CVE-2007-6638](https://github.com/alt3kx/CVE-2007-6638) : ![starts](https://img.shields.io/github/stars/alt3kx/CVE-2007-6638.svg) ![forks](https://img.shields.io/github/forks/alt3kx/CVE-2007-6638.svg)
 
-## CVE-2007-6483
- Directory traversal vulnerability in SafeNet Sentinel Protection Server 7.0.0 through 7.4.0 and possibly earlier versions, and Sentinel Keys Server 1.0.3 and possibly earlier versions, allows remote attackers to read arbitrary files via a .. (dot dot) in the query string.
-
-- [https://github.com/Lucreza/sentinel_exploit](https://github.com/Lucreza/sentinel_exploit) : ![starts](https://img.shields.io/github/stars/Lucreza/sentinel_exploit.svg) ![forks](https://img.shields.io/github/forks/Lucreza/sentinel_exploit.svg)
-
 ## CVE-2007-6377
  Stack-based buffer overflow in the PassThru functionality in ext.dll in BadBlue 2.72b and earlier allows remote attackers to execute arbitrary code via a long query string.
 
@@ -123,25 +118,25 @@
 
 - [https://github.com/rushikesh-a-bhujbal/CVE-2007-2447](https://github.com/rushikesh-a-bhujbal/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/rushikesh-a-bhujbal/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/rushikesh-a-bhujbal/CVE-2007-2447.svg)
 
-- [https://github.com/r3vpwnx/CVE-2007-2447](https://github.com/r3vpwnx/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/r3vpwnx/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/r3vpwnx/CVE-2007-2447.svg)
-
 - [https://github.com/nika0x38/CVE-2007-2447](https://github.com/nika0x38/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/nika0x38/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/nika0x38/CVE-2007-2447.svg)
 
 - [https://github.com/testaross4/CVE-2007-2447](https://github.com/testaross4/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/testaross4/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/testaross4/CVE-2007-2447.svg)
+
+- [https://github.com/r3vpwnx/CVE-2007-2447](https://github.com/r3vpwnx/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/r3vpwnx/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/r3vpwnx/CVE-2007-2447.svg)
 
 - [https://github.com/0xKn/CVE-2007-2447](https://github.com/0xKn/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/0xKn/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/0xKn/CVE-2007-2447.svg)
 
 - [https://github.com/IamLucif3r/CVE-2007-2447-Exploit](https://github.com/IamLucif3r/CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/IamLucif3r/CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/IamLucif3r/CVE-2007-2447-Exploit.svg)
 
-- [https://github.com/MikeRega7/CVE-2007-2447-RCE](https://github.com/MikeRega7/CVE-2007-2447-RCE) : ![starts](https://img.shields.io/github/stars/MikeRega7/CVE-2007-2447-RCE.svg) ![forks](https://img.shields.io/github/forks/MikeRega7/CVE-2007-2447-RCE.svg)
-
 - [https://github.com/elphon/CVE-2007-2447-Exploit](https://github.com/elphon/CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/elphon/CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/elphon/CVE-2007-2447-Exploit.svg)
+
+- [https://github.com/MikeRega7/CVE-2007-2447-RCE](https://github.com/MikeRega7/CVE-2007-2447-RCE) : ![starts](https://img.shields.io/github/stars/MikeRega7/CVE-2007-2447-RCE.svg) ![forks](https://img.shields.io/github/forks/MikeRega7/CVE-2007-2447-RCE.svg)
 
 - [https://github.com/bdunlap9/CVE-2007-2447_python](https://github.com/bdunlap9/CVE-2007-2447_python) : ![starts](https://img.shields.io/github/stars/bdunlap9/CVE-2007-2447_python.svg) ![forks](https://img.shields.io/github/forks/bdunlap9/CVE-2007-2447_python.svg)
 
-- [https://github.com/nulltrace1336/Samba-Exploit-CVE-2007-2447](https://github.com/nulltrace1336/Samba-Exploit-CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/nulltrace1336/Samba-Exploit-CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/nulltrace1336/Samba-Exploit-CVE-2007-2447.svg)
-
 - [https://github.com/MrRoma577/exploit_cve-2007-2447_again](https://github.com/MrRoma577/exploit_cve-2007-2447_again) : ![starts](https://img.shields.io/github/stars/MrRoma577/exploit_cve-2007-2447_again.svg) ![forks](https://img.shields.io/github/forks/MrRoma577/exploit_cve-2007-2447_again.svg)
+
+- [https://github.com/nulltrace1336/Samba-Exploit-CVE-2007-2447](https://github.com/nulltrace1336/Samba-Exploit-CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/nulltrace1336/Samba-Exploit-CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/nulltrace1336/Samba-Exploit-CVE-2007-2447.svg)
 
 - [https://github.com/ShivamDey/Samba-CVE-2007-2447-Exploit](https://github.com/ShivamDey/Samba-CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/ShivamDey/Samba-CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/ShivamDey/Samba-CVE-2007-2447-Exploit.svg)
 
