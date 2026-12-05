@@ -3,6 +3,11 @@
 
 - [https://github.com/lem0nSec/CVE-2010-5301](https://github.com/lem0nSec/CVE-2010-5301) : ![starts](https://img.shields.io/github/stars/lem0nSec/CVE-2010-5301.svg) ![forks](https://img.shields.io/github/forks/lem0nSec/CVE-2010-5301.svg)
 
+## CVE-2010-5286
+ Directory traversal vulnerability in Jstore (com_jstore) component for Joomla! allows remote attackers to read arbitrary files and possibly have unspecified other impact via a .. (dot dot) in the controller parameter to index.php.
+
+- [https://github.com/Jonathan1010/CVE-2010-5286](https://github.com/Jonathan1010/CVE-2010-5286) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-5286.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-5286.svg)
+
 ## CVE-2010-5230
  Multiple untrusted search path vulnerabilities in MicroStation 7.1 allow local users to gain privileges via a Trojan horse (1) mptools.dll, (2) baseman.dll, (3) wintab32.dll, or (4) wintab.dll file in the current working directory, as demonstrated by a directory that contains a .hln or .rdl file.  NOTE: some of these details are obtained from third party information.
 
