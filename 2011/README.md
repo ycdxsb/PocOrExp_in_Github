@@ -22,11 +22,6 @@
 
 - [https://github.com/XavLimSG/Zenphoto-1.4.1.4-CVE-2011-4825-RCE](https://github.com/XavLimSG/Zenphoto-1.4.1.4-CVE-2011-4825-RCE) : ![starts](https://img.shields.io/github/stars/XavLimSG/Zenphoto-1.4.1.4-CVE-2011-4825-RCE.svg) ![forks](https://img.shields.io/github/forks/XavLimSG/Zenphoto-1.4.1.4-CVE-2011-4825-RCE.svg)
 
-## CVE-2011-4367
- Multiple directory traversal vulnerabilities in MyFaces JavaServer Faces (JSF) in Apache MyFaces Core 2.0.x before 2.0.12 and 2.1.x before 2.1.6 allow remote attackers to read arbitrary files via a .. (dot dot) in the (1) ln parameter to faces/javax.faces.resource/web.xml or (2) the PATH_INFO to faces/javax.faces.resource/.
-
-- [https://github.com/shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11](https://github.com/shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11) : ![starts](https://img.shields.io/github/stars/shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11.svg)
-
 ## CVE-2011-4107
  The simplexml_load_string function in the XML import plug-in (libraries/import/xml.php) in phpMyAdmin 3.4.x before 3.4.7.1 and 3.3.x before 3.3.10.5 allows remote authenticated users to read arbitrary files via XML data containing external entity references, aka an XML external entity (XXE) injection attack.
 
@@ -107,9 +102,9 @@
 
 - [https://github.com/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit](https://github.com/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit) : ![starts](https://img.shields.io/github/stars/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit.svg)
 
-- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
-
 - [https://github.com/cybermads/CVE-2011-2523](https://github.com/cybermads/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/cybermads/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/cybermads/CVE-2011-2523.svg)
+
+- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
 
 - [https://github.com/krill-x7/CVE-2011-2523](https://github.com/krill-x7/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/krill-x7/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/krill-x7/CVE-2011-2523.svg)
 
@@ -131,17 +126,17 @@
 
 - [https://github.com/lghost256/vsftpd234-exploit](https://github.com/lghost256/vsftpd234-exploit) : ![starts](https://img.shields.io/github/stars/lghost256/vsftpd234-exploit.svg) ![forks](https://img.shields.io/github/forks/lghost256/vsftpd234-exploit.svg)
 
+- [https://github.com/Gr4ykt/CVE-2011-2523](https://github.com/Gr4ykt/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gr4ykt/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gr4ykt/CVE-2011-2523.svg)
+
 - [https://github.com/0xSojalSec/-CVE-2011-2523](https://github.com/0xSojalSec/-CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/-CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/-CVE-2011-2523.svg)
 
-- [https://github.com/Gr4ykt/CVE-2011-2523](https://github.com/Gr4ykt/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gr4ykt/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gr4ykt/CVE-2011-2523.svg)
+- [https://github.com/hklabCR/CVE-2011-2523](https://github.com/hklabCR/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/hklabCR/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/hklabCR/CVE-2011-2523.svg)
+
+- [https://github.com/sug4r-wr41th/CVE-2011-2523](https://github.com/sug4r-wr41th/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/sug4r-wr41th/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/sug4r-wr41th/CVE-2011-2523.svg)
 
 - [https://github.com/0xSojalSec/CVE-2011-2523](https://github.com/0xSojalSec/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/CVE-2011-2523.svg)
 
 - [https://github.com/Gvln-S/CVE-2011-2523](https://github.com/Gvln-S/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gvln-S/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gvln-S/CVE-2011-2523.svg)
-
-- [https://github.com/sug4r-wr41th/CVE-2011-2523](https://github.com/sug4r-wr41th/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/sug4r-wr41th/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/sug4r-wr41th/CVE-2011-2523.svg)
-
-- [https://github.com/hklabCR/CVE-2011-2523](https://github.com/hklabCR/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/hklabCR/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/hklabCR/CVE-2011-2523.svg)
 
 - [https://github.com/vaishnavucv/CVE-2011-2523](https://github.com/vaishnavucv/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/vaishnavucv/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/vaishnavucv/CVE-2011-2523.svg)
 
@@ -167,11 +162,13 @@
 
 - [https://github.com/AnugiArrawwala/CVE-Research](https://github.com/AnugiArrawwala/CVE-Research) : ![starts](https://img.shields.io/github/stars/AnugiArrawwala/CVE-Research.svg) ![forks](https://img.shields.io/github/forks/AnugiArrawwala/CVE-Research.svg)
 
+- [https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor) : ![starts](https://img.shields.io/github/stars/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg) ![forks](https://img.shields.io/github/forks/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg)
+
 - [https://github.com/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report](https://github.com/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report) : ![starts](https://img.shields.io/github/stars/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report.svg) ![forks](https://img.shields.io/github/forks/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report.svg)
 
-- [https://github.com/Lychi3/vsftpd-backdoor](https://github.com/Lychi3/vsftpd-backdoor) : ![starts](https://img.shields.io/github/stars/Lychi3/vsftpd-backdoor.svg) ![forks](https://img.shields.io/github/forks/Lychi3/vsftpd-backdoor.svg)
-
 - [https://github.com/yagnikkrish/metasploitable-penetration-testing-lab](https://github.com/yagnikkrish/metasploitable-penetration-testing-lab) : ![starts](https://img.shields.io/github/stars/yagnikkrish/metasploitable-penetration-testing-lab.svg) ![forks](https://img.shields.io/github/forks/yagnikkrish/metasploitable-penetration-testing-lab.svg)
+
+- [https://github.com/Lychi3/vsftpd-backdoor](https://github.com/Lychi3/vsftpd-backdoor) : ![starts](https://img.shields.io/github/stars/Lychi3/vsftpd-backdoor.svg) ![forks](https://img.shields.io/github/forks/Lychi3/vsftpd-backdoor.svg)
 
 - [https://github.com/davidlares/vsftpd-exploitation](https://github.com/davidlares/vsftpd-exploitation) : ![starts](https://img.shields.io/github/stars/davidlares/vsftpd-exploitation.svg) ![forks](https://img.shields.io/github/forks/davidlares/vsftpd-exploitation.svg)
 
@@ -209,9 +206,9 @@
 
 - [https://github.com/Nutsulejustine/pentest-metasploitable](https://github.com/Nutsulejustine/pentest-metasploitable) : ![starts](https://img.shields.io/github/stars/Nutsulejustine/pentest-metasploitable.svg) ![forks](https://img.shields.io/github/forks/Nutsulejustine/pentest-metasploitable.svg)
 
-- [https://github.com/Tr00jan99/PwnTillDawn-Portal-Walkthrough](https://github.com/Tr00jan99/PwnTillDawn-Portal-Walkthrough) : ![starts](https://img.shields.io/github/stars/Tr00jan99/PwnTillDawn-Portal-Walkthrough.svg) ![forks](https://img.shields.io/github/forks/Tr00jan99/PwnTillDawn-Portal-Walkthrough.svg)
-
 - [https://github.com/NitinSukthe-G/OpenVAS-Vulnerability-Assessment-Incident-Response](https://github.com/NitinSukthe-G/OpenVAS-Vulnerability-Assessment-Incident-Response) : ![starts](https://img.shields.io/github/stars/NitinSukthe-G/OpenVAS-Vulnerability-Assessment-Incident-Response.svg) ![forks](https://img.shields.io/github/forks/NitinSukthe-G/OpenVAS-Vulnerability-Assessment-Incident-Response.svg)
+
+- [https://github.com/Tr00jan99/PwnTillDawn-Portal-Walkthrough](https://github.com/Tr00jan99/PwnTillDawn-Portal-Walkthrough) : ![starts](https://img.shields.io/github/stars/Tr00jan99/PwnTillDawn-Portal-Walkthrough.svg) ![forks](https://img.shields.io/github/forks/Tr00jan99/PwnTillDawn-Portal-Walkthrough.svg)
 
 - [https://github.com/Spidey1919/vsftpd-2.3.4-rce-assessment](https://github.com/Spidey1919/vsftpd-2.3.4-rce-assessment) : ![starts](https://img.shields.io/github/stars/Spidey1919/vsftpd-2.3.4-rce-assessment.svg) ![forks](https://img.shields.io/github/forks/Spidey1919/vsftpd-2.3.4-rce-assessment.svg)
 
@@ -306,6 +303,11 @@
  The vsf_filename_passes_filter function in ls.c in vsftpd before 2.3.3 allows remote authenticated users to cause a denial of service (CPU consumption and process slot exhaustion) via crafted glob expressions in STAT commands in multiple FTP sessions, a different vulnerability than CVE-2010-2632.
 
 - [https://github.com/s3mPr1linux/CVE-2011-0762](https://github.com/s3mPr1linux/CVE-2011-0762) : ![starts](https://img.shields.io/github/stars/s3mPr1linux/CVE-2011-0762.svg) ![forks](https://img.shields.io/github/forks/s3mPr1linux/CVE-2011-0762.svg)
+
+## CVE-2011-0518
+ Directory traversal vulnerability in core/lib/router.php in LotusCMS Fraise 3.0, when magic_quotes_gpc is disabled, allows remote attackers to include and execute arbitrary local files via the system parameter to index.php.
+
+- [https://github.com/Jonathan1010/CVE-2011-0518](https://github.com/Jonathan1010/CVE-2011-0518) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2011-0518.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2011-0518.svg)
 
 ## CVE-2011-0228
  The Data Security component in Apple iOS before 4.2.10 and 4.3.x before 4.3.5 does not check the basicConstraints parameter during validation of X.509 certificate chains, which allows man-in-the-middle attackers to spoof an SSL server by using a non-CA certificate to sign a certificate for an arbitrary domain.
