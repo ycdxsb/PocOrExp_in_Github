@@ -8,6 +8,8 @@
 
 - [https://github.com/D3Ext/CVE-2015-10141](https://github.com/D3Ext/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/D3Ext/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/D3Ext/CVE-2015-10141.svg)
 
+- [https://github.com/Jonathan1010/CVE-2015-10141](https://github.com/Jonathan1010/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-10141.svg)
+
 - [https://github.com/K3ysTr0K3R/CVE-2015-10141](https://github.com/K3ysTr0K3R/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2015-10141.svg)
 
 - [https://github.com/n0m4d22/PoC-CVE-2015-10141-Xdebug](https://github.com/n0m4d22/PoC-CVE-2015-10141-Xdebug) : ![starts](https://img.shields.io/github/stars/n0m4d22/PoC-CVE-2015-10141-Xdebug.svg) ![forks](https://img.shields.io/github/forks/n0m4d22/PoC-CVE-2015-10141-Xdebug.svg)
@@ -21,6 +23,11 @@
  A vulnerability has been found in j-nowak workout-organizer and classified as critical. This vulnerability affects unknown code. The manipulation leads to sql injection. The patch is identified as 13cd6c3d1210640bfdb39872b2bb3597aa991279. It is recommended to apply a patch to fix this issue. VDB-217714 is the identifier assigned to this vulnerability.
 
 - [https://github.com/andrenasx/CVE-2015-10034](https://github.com/andrenasx/CVE-2015-10034) : ![starts](https://img.shields.io/github/stars/andrenasx/CVE-2015-10034.svg) ![forks](https://img.shields.io/github/forks/andrenasx/CVE-2015-10034.svg)
+
+## CVE-2015-9499
+ The Showbiz Pro plugin through 1.7.1 for WordPress has PHP code execution by uploading a .php file within a ZIP archive.
+
+- [https://github.com/Jonathan1010/CVE-2015-9499](https://github.com/Jonathan1010/CVE-2015-9499) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-9499.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-9499.svg)
 
 ## CVE-2015-9357
  The akismet plugin before 3.1.5 for WordPress has XSS.
@@ -121,6 +128,8 @@
 
 - [https://github.com/Philip-Otter/CVE-2015-8351_Otter_Remix](https://github.com/Philip-Otter/CVE-2015-8351_Otter_Remix) : ![starts](https://img.shields.io/github/stars/Philip-Otter/CVE-2015-8351_Otter_Remix.svg) ![forks](https://img.shields.io/github/forks/Philip-Otter/CVE-2015-8351_Otter_Remix.svg)
 
+- [https://github.com/Jonathan1010/CVE-2015-8351](https://github.com/Jonathan1010/CVE-2015-8351) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-8351.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-8351.svg)
+
 ## CVE-2015-8299
  Buffer overflow in the Group messages monitor (Falcon) in KNX ETS 4.1.5 (Build 3246) allows remote attackers to execute arbitrary code via a crafted KNXnet/IP UDP packet.
 
@@ -220,6 +229,13 @@
  Red Hat JBoss A-MQ 6.x; BPM Suite (BPMS) 6.x; BRMS 6.x and 5.x; Data Grid (JDG) 6.x; Data Virtualization (JDV) 6.x and 5.x; Enterprise Application Platform 6.x, 5.x, and 4.3.x; Fuse 6.x; Fuse Service Works (FSW) 6.x; Operations Network (JBoss ON) 3.x; Portal 6.x; SOA Platform (SOA-P) 5.x; Web Server (JWS) 3.x; Red Hat OpenShift/xPAAS 3.x; and Red Hat Subscription Asset Manager 1.3 allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the Apache Commons Collections (ACC) library.
 
 - [https://github.com/ianxtianxt/CVE-2015-7501](https://github.com/ianxtianxt/CVE-2015-7501) : ![starts](https://img.shields.io/github/stars/ianxtianxt/CVE-2015-7501.svg) ![forks](https://img.shields.io/github/forks/ianxtianxt/CVE-2015-7501.svg)
+
+- [https://github.com/Jonathan1010/CVE-2015-7501](https://github.com/Jonathan1010/CVE-2015-7501) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7501.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7501.svg)
+
+## CVE-2015-7450
+ Serialized-object interfaces in certain IBM analytics, business solutions, cognitive, IT infrastructure, and mobile and social products allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the InvokerTransformer class in the Apache Commons Collections library.
+
+- [https://github.com/Jonathan1010/CVE-2015-7450](https://github.com/Jonathan1010/CVE-2015-7450) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7450.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7450.svg)
 
 ## CVE-2015-7297
  SQL injection vulnerability in Joomla! 3.2 before 3.4.4 allows remote attackers to execute arbitrary SQL commands via unspecified vectors, a different vulnerability than CVE-2015-7858.
@@ -512,6 +528,11 @@
 
 - [https://github.com/vincd/CVE-2015-4495](https://github.com/vincd/CVE-2015-4495) : ![starts](https://img.shields.io/github/stars/vincd/CVE-2015-4495.svg) ![forks](https://img.shields.io/github/forks/vincd/CVE-2015-4495.svg)
 
+## CVE-2015-4455
+ Unrestricted file upload vulnerability in includes/upload.php in the Aviary Image Editor Add-on For Gravity Forms plugin 3.0 beta for WordPress allows remote attackers to execute arbitrary code by uploading a file with an executable extension, then accessing it via a direct request to the file in wp-content/uploads/gform_aviary.
+
+- [https://github.com/Jonathan1010/CVE-2015-4455](https://github.com/Jonathan1010/CVE-2015-4455) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-4455.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-4455.svg)
+
 ## CVE-2015-4133
  Unrestricted file upload vulnerability in admin/scripts/FileUploader/php.php in the ReFlex Gallery plugin before 3.1.4 for WordPress allows remote attackers to execute arbitrary PHP code by uploading a file with a PHP extension, then accessing it via a direct request to the file in uploads/ directory.
 
@@ -760,8 +781,6 @@
 
 - [https://github.com/ethanedits/iqvw64e-privilege-escalation](https://github.com/ethanedits/iqvw64e-privilege-escalation) : ![starts](https://img.shields.io/github/stars/ethanedits/iqvw64e-privilege-escalation.svg) ![forks](https://img.shields.io/github/forks/ethanedits/iqvw64e-privilege-escalation.svg)
 
-- [https://github.com/antoniorauso/NalCaller](https://github.com/antoniorauso/NalCaller) : ![starts](https://img.shields.io/github/stars/antoniorauso/NalCaller.svg) ![forks](https://img.shields.io/github/forks/antoniorauso/NalCaller.svg)
-
 ## CVE-2015-2231
  ** RESERVED ** This candidate has been reserved by an organization or individual that will use it when announcing a new security problem.  When the candidate has been publicized, the details for this candidate will be provided.
 
@@ -884,6 +903,8 @@
 - [https://github.com/hedgecore/HTTPsys](https://github.com/hedgecore/HTTPsys) : ![starts](https://img.shields.io/github/stars/hedgecore/HTTPsys.svg) ![forks](https://img.shields.io/github/forks/hedgecore/HTTPsys.svg)
 
 - [https://github.com/u0pattern/Remove-IIS-RIIS](https://github.com/u0pattern/Remove-IIS-RIIS) : ![starts](https://img.shields.io/github/stars/u0pattern/Remove-IIS-RIIS.svg) ![forks](https://img.shields.io/github/forks/u0pattern/Remove-IIS-RIIS.svg)
+
+- [https://github.com/Jonathan1010/CVE-2015-1635](https://github.com/Jonathan1010/CVE-2015-1635) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-1635.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-1635.svg)
 
 - [https://github.com/h3x0v3rl0rd/CVE-2015-1635](https://github.com/h3x0v3rl0rd/CVE-2015-1635) : ![starts](https://img.shields.io/github/stars/h3x0v3rl0rd/CVE-2015-1635.svg) ![forks](https://img.shields.io/github/forks/h3x0v3rl0rd/CVE-2015-1635.svg)
 
@@ -1089,9 +1110,9 @@
 
 - [https://github.com/chayim/GHOSTCHECK-cve-2015-0235](https://github.com/chayim/GHOSTCHECK-cve-2015-0235) : ![starts](https://img.shields.io/github/stars/chayim/GHOSTCHECK-cve-2015-0235.svg) ![forks](https://img.shields.io/github/forks/chayim/GHOSTCHECK-cve-2015-0235.svg)
 
-- [https://github.com/1and1-serversupport/ghosttester](https://github.com/1and1-serversupport/ghosttester) : ![starts](https://img.shields.io/github/stars/1and1-serversupport/ghosttester.svg) ![forks](https://img.shields.io/github/forks/1and1-serversupport/ghosttester.svg)
-
 - [https://github.com/koudaiii-archives/cookbook-update-glibc](https://github.com/koudaiii-archives/cookbook-update-glibc) : ![starts](https://img.shields.io/github/stars/koudaiii-archives/cookbook-update-glibc.svg) ![forks](https://img.shields.io/github/forks/koudaiii-archives/cookbook-update-glibc.svg)
+
+- [https://github.com/1and1-serversupport/ghosttester](https://github.com/1and1-serversupport/ghosttester) : ![starts](https://img.shields.io/github/stars/1and1-serversupport/ghosttester.svg) ![forks](https://img.shields.io/github/forks/1and1-serversupport/ghosttester.svg)
 
 - [https://github.com/favoretti/lenny-libc6](https://github.com/favoretti/lenny-libc6) : ![starts](https://img.shields.io/github/stars/favoretti/lenny-libc6.svg) ![forks](https://img.shields.io/github/forks/favoretti/lenny-libc6.svg)
 
