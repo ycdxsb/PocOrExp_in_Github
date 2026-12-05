@@ -111719,10 +111719,17 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/arturo-b-cmu/cve-2016-20012](https://github.com/arturo-b-cmu/cve-2016-20012) : ![starts](https://img.shields.io/github/stars/arturo-b-cmu/cve-2016-20012.svg) ![forks](https://img.shields.io/github/forks/arturo-b-cmu/cve-2016-20012.svg)
 
+## CVE-2016-15043
+ The WP Mobile Detector plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in resize.php file in versions up to, and including, 3.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected sites server which may make remote code execution possible.
+
+- [https://github.com/Jonathan1010/CVE-2016-15043](https://github.com/Jonathan1010/CVE-2016-15043) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15043.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15043.svg)
+
 ## CVE-2016-15042
  The Frontend File Manager (versions  4.0), N-Media Post Front-end Form (versions  1.1) plugins for WordPress are vulnerable to arbitrary file uploads due to missing file type validation via the `nm_filemanager_upload_file` and `nm_postfront_upload_file` AJAX actions. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected sites server which may make remote code execution possible.
 
 - [https://github.com/ImBIOS/lab-cve-2016-15042](https://github.com/ImBIOS/lab-cve-2016-15042) : ![starts](https://img.shields.io/github/stars/ImBIOS/lab-cve-2016-15042.svg) ![forks](https://img.shields.io/github/forks/ImBIOS/lab-cve-2016-15042.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-15042](https://github.com/Jonathan1010/CVE-2016-15042) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15042.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15042.svg)
 
 ## CVE-2016-15041
  The MainWP Dashboard – The Private WordPress Manager for Multiple Website Maintenance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the ‘mwp_setup_purchase_username’ parameter in versions up to, and including, 3.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
@@ -111872,15 +111879,17 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/cved-sources/cve-2016-10033](https://github.com/cved-sources/cve-2016-10033) : ![starts](https://img.shields.io/github/stars/cved-sources/cve-2016-10033.svg) ![forks](https://img.shields.io/github/forks/cved-sources/cve-2016-10033.svg)
 
+- [https://github.com/ElnurBDa/CVE-2016-10033](https://github.com/ElnurBDa/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/ElnurBDa/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/ElnurBDa/CVE-2016-10033.svg)
+
 - [https://github.com/Bajunan/CVE-2016-10033](https://github.com/Bajunan/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/Bajunan/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/Bajunan/CVE-2016-10033.svg)
 
-- [https://github.com/CAOlvchonger/CVE-2016-10033](https://github.com/CAOlvchonger/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/CAOlvchonger/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/CAOlvchonger/CVE-2016-10033.svg)
-
-- [https://github.com/ElnurBDa/CVE-2016-10033](https://github.com/ElnurBDa/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/ElnurBDa/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/ElnurBDa/CVE-2016-10033.svg)
+- [https://github.com/Jonathan1010/CVE-2016-10033](https://github.com/Jonathan1010/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-10033.svg)
 
 - [https://github.com/qwertyuiop12138/CVE-2016-10033](https://github.com/qwertyuiop12138/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/qwertyuiop12138/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/qwertyuiop12138/CVE-2016-10033.svg)
 
 - [https://github.com/blue-chocolates/CVE-2016-10033](https://github.com/blue-chocolates/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/blue-chocolates/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/blue-chocolates/CVE-2016-10033.svg)
+
+- [https://github.com/CAOlvchonger/CVE-2016-10033](https://github.com/CAOlvchonger/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/CAOlvchonger/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/CAOlvchonger/CVE-2016-10033.svg)
 
 - [https://github.com/googlesky/CVE-2016-10033](https://github.com/googlesky/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2016-10033.svg)
 
@@ -111985,6 +111994,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/cved-sources/cve-2016-8869](https://github.com/cved-sources/cve-2016-8869) : ![starts](https://img.shields.io/github/stars/cved-sources/cve-2016-8869.svg) ![forks](https://img.shields.io/github/forks/cved-sources/cve-2016-8869.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-8869](https://github.com/Jonathan1010/CVE-2016-8869) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-8869.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-8869.svg)
+
 - [https://github.com/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870](https://github.com/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870) : ![starts](https://img.shields.io/github/stars/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870.svg) ![forks](https://img.shields.io/github/forks/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870.svg)
 
 ## CVE-2016-8863
@@ -112017,9 +112028,9 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 ## CVE-2016-8735
  Remote code execution is possible with Apache Tomcat before 6.0.48, 7.x before 7.0.73, 8.x before 8.0.39, 8.5.x before 8.5.7, and 9.x before 9.0.0.M12 if JmxRemoteLifecycleListener is used and an attacker can reach JMX ports. The issue exists because this listener wasn't updated for consistency with the CVE-2016-3427 Oracle patch that affected credential types.
 
-- [https://github.com/ianxtianxt/CVE-2016-8735](https://github.com/ianxtianxt/CVE-2016-8735) : ![starts](https://img.shields.io/github/stars/ianxtianxt/CVE-2016-8735.svg) ![forks](https://img.shields.io/github/forks/ianxtianxt/CVE-2016-8735.svg)
-
 - [https://github.com/googlesky/CVE-2016-8735](https://github.com/googlesky/CVE-2016-8735) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2016-8735.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2016-8735.svg)
+
+- [https://github.com/ianxtianxt/CVE-2016-8735](https://github.com/ianxtianxt/CVE-2016-8735) : ![starts](https://img.shields.io/github/stars/ianxtianxt/CVE-2016-8735.svg) ![forks](https://img.shields.io/github/forks/ianxtianxt/CVE-2016-8735.svg)
 
 ## CVE-2016-8655
  Race condition in net/packet/af_packet.c in the Linux kernel through 4.8.12 allows local users to gain privileges or cause a denial of service (use-after-free) by leveraging the CAP_NET_RAW capability to change a socket version, related to the packet_set_ring and packet_setsockopt functions.
@@ -112032,9 +112043,9 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/WhatsWrongAndWhy/CVE-2016-8655](https://github.com/WhatsWrongAndWhy/CVE-2016-8655) : ![starts](https://img.shields.io/github/stars/WhatsWrongAndWhy/CVE-2016-8655.svg) ![forks](https://img.shields.io/github/forks/WhatsWrongAndWhy/CVE-2016-8655.svg)
 
-- [https://github.com/KosukeShimofuji/CVE-2016-8655](https://github.com/KosukeShimofuji/CVE-2016-8655) : ![starts](https://img.shields.io/github/stars/KosukeShimofuji/CVE-2016-8655.svg) ![forks](https://img.shields.io/github/forks/KosukeShimofuji/CVE-2016-8655.svg)
-
 - [https://github.com/scarvell/cve-2016-8655](https://github.com/scarvell/cve-2016-8655) : ![starts](https://img.shields.io/github/stars/scarvell/cve-2016-8655.svg) ![forks](https://img.shields.io/github/forks/scarvell/cve-2016-8655.svg)
+
+- [https://github.com/KosukeShimofuji/CVE-2016-8655](https://github.com/KosukeShimofuji/CVE-2016-8655) : ![starts](https://img.shields.io/github/stars/KosukeShimofuji/CVE-2016-8655.svg) ![forks](https://img.shields.io/github/forks/KosukeShimofuji/CVE-2016-8655.svg)
 
 ## CVE-2016-8636
  Integer overflow in the mem_check_range function in drivers/infiniband/sw/rxe/rxe_mr.c in the Linux kernel before 4.9.10 allows local users to cause a denial of service (memory corruption), obtain sensitive information from kernel memory, or possibly have unspecified other impact via a write or read request involving the "RDMA protocol over infiniband" (aka Soft RoCE) technology.
@@ -112325,6 +112336,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/KosukeShimofuji/CVE-2016-5734](https://github.com/KosukeShimofuji/CVE-2016-5734) : ![starts](https://img.shields.io/github/stars/KosukeShimofuji/CVE-2016-5734.svg) ![forks](https://img.shields.io/github/forks/KosukeShimofuji/CVE-2016-5734.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-5734](https://github.com/Jonathan1010/CVE-2016-5734) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5734.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5734.svg)
+
 - [https://github.com/HKirito/phpmyadmin4.4_cve-2016-5734](https://github.com/HKirito/phpmyadmin4.4_cve-2016-5734) : ![starts](https://img.shields.io/github/stars/HKirito/phpmyadmin4.4_cve-2016-5734.svg) ![forks](https://img.shields.io/github/forks/HKirito/phpmyadmin4.4_cve-2016-5734.svg)
 
 ## CVE-2016-5725
@@ -112352,10 +112365,17 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/unkaktus/grill](https://github.com/unkaktus/grill) : ![starts](https://img.shields.io/github/stars/unkaktus/grill.svg) ![forks](https://img.shields.io/github/forks/unkaktus/grill.svg)
 
+## CVE-2016-5674
+ __debugging_center_utils___.php in NUUO NVRmini 2 1.7.5 through 3.0.0, NUUO NVRsolo 1.7.5 through 3.0.0, and NETGEAR ReadyNAS Surveillance 1.1.1 through 1.4.1 allows remote attackers to execute arbitrary PHP code via the log parameter.
+
+- [https://github.com/Jonathan1010/CVE-2016-5674](https://github.com/Jonathan1010/CVE-2016-5674) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5674.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5674.svg)
+
 ## CVE-2016-5649
  A vulnerability is in the 'BSW_cxttongr.htm' page of the Netgear DGN2200, version DGN2200-V1.0.0.50_7.0.50, and DGND3700, version DGND3700-V1.0.0.17_1.0.17, which can allow a remote attacker to access this page without any authentication. When processed, it exposes the admin password in clear text before it gets redirected to absw_vfysucc.cgia. An attacker can use this password to gain administrator access to the targeted router's web interface.
 
 - [https://github.com/lilloX/routerPWN](https://github.com/lilloX/routerPWN) : ![starts](https://img.shields.io/github/stars/lilloX/routerPWN.svg) ![forks](https://img.shields.io/github/forks/lilloX/routerPWN.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-5649](https://github.com/Jonathan1010/CVE-2016-5649) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5649.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5649.svg)
 
 ## CVE-2016-5640
  Directory traversal vulnerability in cgi-bin/rftest.cgi on Crestron AirMedia AM-100 devices with firmware before 1.4.0.13 allows remote attackers to execute arbitrary commands via a .. (dot dot) in the ATE_COMMAND parameter.
@@ -112471,17 +112491,17 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/googlesky/CVE-2016-5195](https://github.com/googlesky/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2016-5195.svg)
 
-- [https://github.com/KosukeShimofuji/CVE-2016-5195](https://github.com/KosukeShimofuji/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/KosukeShimofuji/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/KosukeShimofuji/CVE-2016-5195.svg)
-
 - [https://github.com/ldenevi/CVE-2016-5195](https://github.com/ldenevi/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/ldenevi/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/ldenevi/CVE-2016-5195.svg)
 
+- [https://github.com/KosukeShimofuji/CVE-2016-5195](https://github.com/KosukeShimofuji/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/KosukeShimofuji/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/KosukeShimofuji/CVE-2016-5195.svg)
+
 - [https://github.com/KongQBin/CVE-2016-5195](https://github.com/KongQBin/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/KongQBin/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/KongQBin/CVE-2016-5195.svg)
+
+- [https://github.com/vudangducminh/CVE-2016-5195](https://github.com/vudangducminh/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/vudangducminh/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/vudangducminh/CVE-2016-5195.svg)
 
 - [https://github.com/fei9747/CVE-2016-5195](https://github.com/fei9747/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/fei9747/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/fei9747/CVE-2016-5195.svg)
 
 - [https://github.com/gogooma125732/CVE-2016-5195](https://github.com/gogooma125732/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/gogooma125732/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/gogooma125732/CVE-2016-5195.svg)
-
-- [https://github.com/vudangducminh/CVE-2016-5195](https://github.com/vudangducminh/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/vudangducminh/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/vudangducminh/CVE-2016-5195.svg)
 
 - [https://github.com/ASUKA39/CVE-2016-5195](https://github.com/ASUKA39/CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/ASUKA39/CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/ASUKA39/CVE-2016-5195.svg)
 
@@ -112499,9 +112519,9 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/sakilahamed/Linux-Kernel-Exploit-LAB](https://github.com/sakilahamed/Linux-Kernel-Exploit-LAB) : ![starts](https://img.shields.io/github/stars/sakilahamed/Linux-Kernel-Exploit-LAB.svg) ![forks](https://img.shields.io/github/forks/sakilahamed/Linux-Kernel-Exploit-LAB.svg)
 
-- [https://github.com/passionchenjianyegmail8/scumjrs](https://github.com/passionchenjianyegmail8/scumjrs) : ![starts](https://img.shields.io/github/stars/passionchenjianyegmail8/scumjrs.svg) ![forks](https://img.shields.io/github/forks/passionchenjianyegmail8/scumjrs.svg)
-
 - [https://github.com/elhaddadalaa788-alt/kernel-exploit-dirtycow-project-subm](https://github.com/elhaddadalaa788-alt/kernel-exploit-dirtycow-project-subm) : ![starts](https://img.shields.io/github/stars/elhaddadalaa788-alt/kernel-exploit-dirtycow-project-subm.svg) ![forks](https://img.shields.io/github/forks/elhaddadalaa788-alt/kernel-exploit-dirtycow-project-subm.svg)
+
+- [https://github.com/passionchenjianyegmail8/scumjrs](https://github.com/passionchenjianyegmail8/scumjrs) : ![starts](https://img.shields.io/github/stars/passionchenjianyegmail8/scumjrs.svg) ![forks](https://img.shields.io/github/forks/passionchenjianyegmail8/scumjrs.svg)
 
 - [https://github.com/1equeneRise/scumjr9](https://github.com/1equeneRise/scumjr9) : ![starts](https://img.shields.io/github/stars/1equeneRise/scumjr9.svg) ![forks](https://img.shields.io/github/forks/1equeneRise/scumjr9.svg)
 
@@ -112511,9 +112531,9 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/mlucianoeze/linux-backport-CVE-2016-5195](https://github.com/mlucianoeze/linux-backport-CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/mlucianoeze/linux-backport-CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/mlucianoeze/linux-backport-CVE-2016-5195.svg)
 
-- [https://github.com/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195](https://github.com/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195.svg)
-
 - [https://github.com/dulanjaya23/Dirty-Cow-CVE-2016-5195-](https://github.com/dulanjaya23/Dirty-Cow-CVE-2016-5195-) : ![starts](https://img.shields.io/github/stars/dulanjaya23/Dirty-Cow-CVE-2016-5195-.svg) ![forks](https://img.shields.io/github/forks/dulanjaya23/Dirty-Cow-CVE-2016-5195-.svg)
+
+- [https://github.com/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195](https://github.com/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195) : ![starts](https://img.shields.io/github/stars/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195.svg) ![forks](https://img.shields.io/github/forks/ZhiQiAnSecFork/DirtyCOW_CVE-2016-5195.svg)
 
 - [https://github.com/KaviDk/dirtyCow](https://github.com/KaviDk/dirtyCow) : ![starts](https://img.shields.io/github/stars/KaviDk/dirtyCow.svg) ![forks](https://img.shields.io/github/forks/KaviDk/dirtyCow.svg)
 
@@ -112856,6 +112876,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088](https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-activemq-cve-2016-3088.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-activemq-cve-2016-3088.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-3088](https://github.com/Jonathan1010/CVE-2016-3088) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-3088.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-3088.svg)
+
 - [https://github.com/vonderchild/CVE-2016-3088](https://github.com/vonderchild/CVE-2016-3088) : ![starts](https://img.shields.io/github/stars/vonderchild/CVE-2016-3088.svg) ![forks](https://img.shields.io/github/forks/vonderchild/CVE-2016-3088.svg)
 
 - [https://github.com/HeArtE4t3r/CVE-2016-3088](https://github.com/HeArtE4t3r/CVE-2016-3088) : ![starts](https://img.shields.io/github/stars/HeArtE4t3r/CVE-2016-3088.svg) ![forks](https://img.shields.io/github/forks/HeArtE4t3r/CVE-2016-3088.svg)
@@ -113057,6 +113079,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
  (1) boardData102.php, (2) boardData103.php, (3) boardDataJP.php, (4) boardDataNA.php, and (5) boardDataWW.php in Netgear WN604 before 3.3.3 and WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, and WNDAP660 before 3.5.5.0 allow remote attackers to execute arbitrary commands.
 
 - [https://github.com/ide0x90/cve-2016-1555](https://github.com/ide0x90/cve-2016-1555) : ![starts](https://img.shields.io/github/stars/ide0x90/cve-2016-1555.svg) ![forks](https://img.shields.io/github/forks/ide0x90/cve-2016-1555.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-1555](https://github.com/Jonathan1010/CVE-2016-1555) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-1555.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-1555.svg)
 
 - [https://github.com/0xd3mr/netgear_wnap320-firmware-reversing](https://github.com/0xd3mr/netgear_wnap320-firmware-reversing) : ![starts](https://img.shields.io/github/stars/0xd3mr/netgear_wnap320-firmware-reversing.svg) ![forks](https://img.shields.io/github/forks/0xd3mr/netgear_wnap320-firmware-reversing.svg)
 
