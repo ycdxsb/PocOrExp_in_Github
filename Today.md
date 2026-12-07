@@ -1,637 +1,290 @@
-# Update 2026-12-06
-## CVE-2026-144409
- Vue I18n is the internationalization plugin for Vue.js. From 7.0.0 until 11.4.14 and from 12.0.0-alpha.1 until 12.0.0-alpha.5, locale-indexed merge and setter APIs use attacker-controlled locale names without requiring own properties or rejecting names inherited from Object.prototype. In modern releases, mergeLocaleMessage() can write into Object.prototype through the special double-underscore proto accessor. The related setters can replace the prototype of shared message or format containers through the double-underscore proto accessor, allowing cross-instance or cross-request resource injection. Applications that pass untrusted locale values or locale-keyed resource objects can experience prototype pollution, built-in modification, denial of service, bypassed checks, or stronger gadget-dependent effects. This issue is fixed in versions 11.4.14 and 12.0.0-alpha.5.
+# Update 2026-12-07
+## CVE-2026-145364
+ Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, an operator-precedence error in convertPeerAuthentication() in pilot/pkg/serviceregistry/ambient/authorization.go omitted the workload-policy-unset guard from the mesh-level STRICT check. When a workload-level PeerAuthentication is PERMISSIVE or DISABLE with portLevelMtls: STRICT, the namespace has no STRICT policy, and the root-namespace mesh policy is STRICT, the converter can leave a dangling policy reference and let ztunnel accept plaintext on the port configured for mTLS. This issue is fixed in versions 1.30.8 and 1.31.4.
 
-- [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
+- [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
 
 
-## CVE-2026-142652
- Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/query passes a user-supplied search term through api/oss/src/dbs/postgres/tracing/utils.py in _handle_fts_field without parameter binding or escaping, allowing an authenticated user who can view spans in one project to alter a query against the tracing database. The attacker can use blind boolean or timing conditions to read traces and spans from every project and tenant, while the separate database containing users, API keys, and secrets is not reachable through this query. This issue is fixed in version 0.122.5.
+## CVE-2026-144944
+ Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permissions, but without access to all projects, to bypass project-level access checks. The create, update, and delete methods call the access check with a project ID of 0, which the check treats as authorized, instead of validating the attendee's actual project. Attackers with a valid low-privilege API token can create, modify, and delete event attendees in private projects they cannot read, and can move attendees into a project they can access to expose private notes, resulting in unauthorized data disclosure, persistent unauthorized modification, and deletion of other users' project data.
 
-- [https://github.com/googlesky/CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142652.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142652.svg)
+- [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) :  ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
 
 
-## CVE-2026-142651
- WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-controlled data into Credentials.IsProfile, allowing an unauthenticated requester to forge profile trust and pass allowAllFiles through the shared GORM connection parser to the MySQL driver. An attacker operating a MySQL server reachable from the WhoDB host can use LOAD DATA LOCAL INFILE handling to receive a chosen file readable by the WhoDB process without an account, session, CSRF token, or user interaction. Exposed files may contain configuration, database credentials, API keys, or other host secrets. This issue is fixed in version 0.134.0.
+## CVE-2026-144419
+ Istio is an open platform to connect, manage, and secure microservices. From 1.29.0 until 1.29.9, 1.30.6, and 1.31.2, AuthorizationPolicy rules using methods in DENY policies or notMethods in ALLOW policies compile to a case-sensitive :method matcher. An HTTP/2 request can change only the method case, such as post instead of POST, avoid the rule, and reach the workload. HTTP/1.1 is not affected because its codec rejects non-uppercase methods. This issue is fixed in versions 1.29.9, 1.30.6, and 1.31.2.
 
-- [https://github.com/googlesky/CVE-2026-142651](https://github.com/googlesky/CVE-2026-142651) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142651.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142651.svg)
+- [https://github.com/googlesky/CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144419.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144419.svg)
 
 
-## CVE-2026-142610
- Laravel is a web application framework. Prior to 12.74.0 and 13.44.1, The multiple_of validation rule, and the gt, gte, lt and lte rules when they compare against another numeric field, expand numeric input using arbitrary-precision arithmetic without bounding its exponent. A request containing a very small or very large exponent value, such as one in scientific notation, can cause excessive memory and CPU use and may exhaust PHP's memory limit. Applications are affected when these rules are applied to an unbounded numeric field, with no preceding bounding rule such as min, max or between combined with bail. Comparisons against literal numbers, and the min, max, between and size rules, are not affected. This issue is fixed in versions 12.74.0 and 13.44.1.
+## CVE-2026-144408
+ Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 and 12.0.0-alpha.4 until 12.0.0-alpha.10, sanitizeTranslatedHtml() in packages/shared/src/sanitize.ts fails to inspect a javascript: URL when escapeParameter is enabled and an attacker-controlled translation ends with an unterminated href or src attribute value. When that translation is rendered as HTML during SSR, the browser continues tokenizing the value into later page markup, closes it at a later quote, and emits the element with the executable URL. This can cause stored XSS in the application origin, including an iframe variant that needs no user interaction. Client-only innerHTML fragment parsing is not affected because the incomplete tag is dropped at the end of the fragment. This issue is fixed in versions 11.4.19 and 12.0.0-alpha.10.
 
-- [https://github.com/googlesky/CVE-2026-142610](https://github.com/googlesky/CVE-2026-142610) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142610.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142610.svg)
+- [https://github.com/googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144408.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144408.svg)
 
 
-## CVE-2026-142596
- Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 8.5.0 until 8.24.10 and 9.12.2, Mongoose's sanitizeProjection can be bypassed by +path selections, object or array aggregation expressions, nested and parent projections, positional projections, $meta, discriminator-specific exclusions, an own __proto__ key, and projection-cast error paths. Applications that pass attacker-controlled data to select(), find(filter, projection), or the projection option while relying on sanitizeProjection can return fields marked select: false, including password hashes, reset tokens, API keys, and nested secrets. Nested exclusion objects, $elemMatch combined with an exclusion or a cast error, and discriminator filters can also cause ordinary queries that do not enable sanitizeProjection to omit the select: false exclusions that Mongoose normally adds. This issue is fixed in versions 8.24.10 and 9.12.2.
+## CVE-2026-144337
+ osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name survives sanitization and is stored as active markup. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping. Attackers can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket, allowing them to read the CSRF token and create a persistent, attacker-controlled administrator account.
 
-- [https://github.com/googlesky/CVE-2026-142596](https://github.com/googlesky/CVE-2026-142596) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142596.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142596.svg)
+- [https://github.com/rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket) :  ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144337-osticket.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144337-osticket.svg)
 
 
-## CVE-2026-139281
-other offset variables in this path.
+## CVE-2026-142700
+ ModStartCMS before 10.2.0 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users externally via the redirect parameter of admin/util/switch_lang. Attackers can craft links on the trusted ModStartCMS domain using absolute or protocol-relative URLs, which UtilController::switchLang() passes unvalidated to Response::redirect(), enabling phishing and credential harvesting.
 
-- [https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit) :  ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-139281-99362-netfs-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-139281-99362-netfs-audit.svg)
-- [https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust](https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust) :  ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust.svg)
-- [https://github.com/inputloop/frag6-healer](https://github.com/inputloop/frag6-healer) :  ![starts](https://img.shields.io/github/stars/inputloop/frag6-healer.svg) ![forks](https://img.shields.io/github/forks/inputloop/frag6-healer.svg)
-- [https://github.com/techdevfun/fraggate](https://github.com/techdevfun/fraggate) :  ![starts](https://img.shields.io/github/stars/techdevfun/fraggate.svg) ![forks](https://img.shields.io/github/forks/techdevfun/fraggate.svg)
+- [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) :  ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
 
 
-## CVE-2026-137330
- vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.
+## CVE-2026-142699
+ ModStartCMS before 10.2.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to upload unsanitized SVG files through the member_data/ueditor_guest endpoint. Attackers can upload SVGs with script elements or event handlers, then lure administrators to the public URL to run script with their session.
 
-- [https://github.com/evenomn/CVE-2026-137330](https://github.com/evenomn/CVE-2026-137330) :  ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-137330.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-137330.svg)
+- [https://github.com/vaibhav1466/CVE-2026-142699](https://github.com/vaibhav1466/CVE-2026-142699) :  ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142699.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142699.svg)
 
 
-## CVE-2026-136988
- The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.
+## CVE-2026-142698
+ ModStartCMS before 10.2.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue arbitrary requests via the member_data/ueditor_guest route's catch action. Attackers can supply URLs in the source[] parameter to reach internal services and cloud metadata endpoints, with image-typed responses saved to storage and publicly retrievable.
 
-- [https://github.com/im0xfay/CVE-2026-136988](https://github.com/im0xfay/CVE-2026-136988) :  ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-136988.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-136988.svg)
+- [https://github.com/vaibhav1466/CVE-2026-142698](https://github.com/vaibhav1466/CVE-2026-142698) :  ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142698.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142698.svg)
 
 
-## CVE-2026-133469
- XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited in the wild. This vulnerability is fixed in 6.9.2 and 6.10.1.
+## CVE-2026-141047
+ Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.
 
-- [https://github.com/alpha-bet-404/CVE-2026-133469-Exploit](https://github.com/alpha-bet-404/CVE-2026-133469-Exploit) :  ![starts](https://img.shields.io/github/stars/alpha-bet-404/CVE-2026-133469-Exploit.svg) ![forks](https://img.shields.io/github/forks/alpha-bet-404/CVE-2026-133469-Exploit.svg)
+- [https://github.com/rxsklife/CVE-2026-141047](https://github.com/rxsklife/CVE-2026-141047) :  ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-141047.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-141047.svg)
 
 
-## CVE-2026-132092
-Django would like to thank Cristian Panaro for reporting this issue.
+## CVE-2026-140229
+ node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, when node-tar processes compressed attacker-controlled input, node zlib can materialize the inflated output before maxDecompressionRatio is evaluated. The guard therefore observes an allocation after it occurred rather than bounding it, allowing memory exhaustion despite the configured ratio limit. This issue is fixed in version 8.0.0.
 
-- [https://github.com/foxcornlab/django-scanner](https://github.com/foxcornlab/django-scanner) :  ![starts](https://img.shields.io/github/stars/foxcornlab/django-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/django-scanner.svg)
+- [https://github.com/googlesky/CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) :  ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140229.svg)
 
 
-## CVE-2026-131914
- Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection
+## CVE-2026-138480
+ Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0.
 
-- [https://github.com/Hakchandara/CVE-2026-131914-POC](https://github.com/Hakchandara/CVE-2026-131914-POC) :  ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-131914-POC.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-131914-POC.svg)
+- [https://github.com/rxsklife/CVE-2026-138480](https://github.com/rxsklife/CVE-2026-138480) :  ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138480.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138480.svg)
 
 
-## CVE-2026-129496
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.
+## CVE-2026-133113
+ Gogs through 0.14.4 contains an authorization bypass vulnerability that allows collaborators with write access to push to protected branches by merging pull requests. Because MergePullRequest skips branch protection checks and PullRequest.Merge omits hook environment variables, attackers can merge commits into branches restricted to allowlisted users.
 
-- [https://github.com/ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm) :  ![starts](https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm.svg) ![forks](https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm.svg)
+- [https://github.com/z3r0s6/CVE-2026-133113](https://github.com/z3r0s6/CVE-2026-133113) :  ![starts](https://img.shields.io/github/stars/z3r0s6/CVE-2026-133113.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/CVE-2026-133113.svg)
 
 
-## CVE-2026-129289
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.
+## CVE-2026-125736
+ ZohoCorp ManageEngine Applications Manager versions 182000 and below were affected by an denial-of-service vulnerability in the management shutdown socket, allowing user to shut down the server by exploiting a default account password used in the challenge-response authentication mechanism.
 
-- [https://github.com/ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm) :  ![starts](https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm.svg) ![forks](https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm.svg)
+- [https://github.com/foxcornlab/applications-manager-scanner](https://github.com/foxcornlab/applications-manager-scanner) :  ![starts](https://img.shields.io/github/stars/foxcornlab/applications-manager-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/applications-manager-scanner.svg)
 
 
-## CVE-2026-128064
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.
+## CVE-2026-125615
+ Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.
 
-- [https://github.com/ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm) :  ![starts](https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm.svg) ![forks](https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm.svg)
+- [https://github.com/Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615) :  ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2026-125615.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2026-125615.svg)
 
 
-## CVE-2026-127148
- The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.
+## CVE-2026-121827
+ ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.
 
-- [https://github.com/Christbowel/CVE-2026-127148-POC](https://github.com/Christbowel/CVE-2026-127148-POC) :  ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-127148-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-127148-POC.svg)
-- [https://github.com/achrafzaryouh/CVE-2026-127148](https://github.com/achrafzaryouh/CVE-2026-127148) :  ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127148.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127148.svg)
+- [https://github.com/foxcornlab/applications-manager-scanner](https://github.com/foxcornlab/applications-manager-scanner) :  ![starts](https://img.shields.io/github/stars/foxcornlab/applications-manager-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/applications-manager-scanner.svg)
 
 
-## CVE-2026-126714
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.
+## CVE-2026-114432
+ The Contact Form 7 WordPress plugin before 6.2.4 does not validate the type or extension of files uploaded through a form file field, and a flaw in its temporary-file cleanup leaves the uploaded file on disk, allowing unauthenticated users to upload arbitrary files to the site. On a stock Debian or Ubuntu Apache configuration, which lists directory contents and maps .phar to the PHP handler, the stored file can be located and executed, leading to Remote Code Execution. On other configurations, including nginx and Apache with .htaccess overrides enabled, the issue is limited to an arbitrary file written into the uploads directory, which may still be served as active content such as HTML or SVG from the site's own origin.
 
-- [https://github.com/ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm) :  ![starts](https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm.svg) ![forks](https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm.svg)
+- [https://github.com/5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab) :  ![starts](https://img.shields.io/github/stars/5ilver-bullet/cve-2026-114432-lab.svg) ![forks](https://img.shields.io/github/forks/5ilver-bullet/cve-2026-114432-lab.svg)
 
 
-## CVE-2026-126542
- WWBN AVideo 6.5 before 29.8.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as any user via Hybridauth social login display names. Attackers can set their X, Facebook, Yahoo or LinkedIn display name to a victim's username and withhold email, causing login.json.php or oauth2.php to log them in as that account, including administrators, without a password.
+## CVE-2026-107493
+The affected code is outside the FIPS module boundary.
 
-- [https://github.com/im0xfay/CVE-2026-126542](https://github.com/im0xfay/CVE-2026-126542) :  ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-126542.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-126542.svg)
+- [https://github.com/suominen/CVE-2026-107493](https://github.com/suominen/CVE-2026-107493) :  ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-107493.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-107493.svg)
 
 
-## CVE-2026-125742
- 7-Zip before 26.06 contains a heap out-of-bounds write vulnerability in the LZX decoder that lets attackers corrupt memory when a continuation CAB volume declares a smaller window. Attackers can entice victims to extract crafted multi-volume CAB archives, where a stale _pos value bypasses bounds checks, enabling arbitrary code execution.
+## CVE-2026-105134
+ A flaw has been found in Ahsay AhsayCBS up to 9.15.2.69/10.3.4.44. This vulnerability affects unknown code of the file /rps/api/json/UpdateReceivers.do of the component Replication Receiver. Executing a manipulation of the argument random can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 9.15.2.70 and 10.3.4.45 is able to resolve this issue. Upgrading the affected component is advised. The initial patch did not fix the security vulnerability properly. An update of the CVE entry to reflect this became necessary.
 
-- [https://github.com/ThomasAtlantis/CVE-2026-125742](https://github.com/ThomasAtlantis/CVE-2026-125742) :  ![starts](https://img.shields.io/github/stars/ThomasAtlantis/CVE-2026-125742.svg) ![forks](https://img.shields.io/github/forks/ThomasAtlantis/CVE-2026-125742.svg)
+- [https://github.com/Jonathan1010/CVE-2026-105134](https://github.com/Jonathan1010/CVE-2026-105134) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-105134.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-105134.svg)
 
 
-## CVE-2026-124827
-Django would like to thank Mohammed Fathy for reporting this issue.
+## CVE-2026-99490
+   the latter remains a pre-existing issue).
 
-- [https://github.com/foxcornlab/django-scanner](https://github.com/foxcornlab/django-scanner) :  ![starts](https://img.shields.io/github/stars/foxcornlab/django-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/django-scanner.svg)
+- [https://github.com/Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490) :  ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99490.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99490.svg)
 
 
-## CVE-2026-123007
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+## CVE-2026-99235
+it does not go away when the user removes a trigger.
 
-- [https://github.com/ikow/nginx2root-poc](https://github.com/ikow/nginx2root-poc) :  ![starts](https://img.shields.io/github/stars/ikow/nginx2root-poc.svg) ![forks](https://img.shields.io/github/forks/ikow/nginx2root-poc.svg)
+- [https://github.com/Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235) :  ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235.svg)
 
 
-## CVE-2026-119741
- rsync before 3.5.2 contains a denial of service vulnerability in the delta-transfer sender's hash_search() in match.c that allows malicious receivers to trigger unbounded strong-checksum work at consecutive offsets. Unauthenticated attackers pulling from a public daemon module can supply weak checksums colliding with consecutive rolling windows plus non-matching strong checksums, exhausting sender CPU across concurrent connections.
+## CVE-2026-77918
+ Gogs through 0.14.4 contains an information disclosure vulnerability that allows authenticated users to view private forks by querying fork listings without per-fork read checks. Attackers with read access to a private base repository can call GET /api/v1/repos/{owner}/{repo}/forks or the Forks web handler to obtain other users' private fork owners, names, descriptions and clone URLs.
 
-- [https://github.com/0417jinze-glitch/CVE-2026-119741-](https://github.com/0417jinze-glitch/CVE-2026-119741-) :  ![starts](https://img.shields.io/github/stars/0417jinze-glitch/CVE-2026-119741-.svg) ![forks](https://img.shields.io/github/forks/0417jinze-glitch/CVE-2026-119741-.svg)
+- [https://github.com/z3r0s6/CVE-2026-77918](https://github.com/z3r0s6/CVE-2026-77918) :  ![starts](https://img.shields.io/github/stars/z3r0s6/CVE-2026-77918.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/CVE-2026-77918.svg)
 
 
-## CVE-2026-116331
- Type confusion in PostgreSQL min/max aggregate optimization allows an object creator to execute arbitrary code as the operating system user running the database, via a user-defined aggregate whose SORTOP option causes the planner to treat the aggregate's input and result as the same type when they differ.  Versions before PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25 are affected.
+## CVE-2026-77647
+ SPIP before 4.4.20 allows unauthenticated remote attackers to execute arbitrary code, as exploited in the wild in August 2026. This is related to incorrect identification of ?php blocks, and var_export's mishandling of certain cases such as presence of a '' character.
 
-- [https://github.com/Hakchandara/CVE-2026-116331-PostgreSQL](https://github.com/Hakchandara/CVE-2026-116331-PostgreSQL) :  ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-116331-PostgreSQL.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-116331-PostgreSQL.svg)
+- [https://github.com/SangSenimanWartefak/CVE-2026-77647](https://github.com/SangSenimanWartefak/CVE-2026-77647) :  ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-77647.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-77647.svg)
 
 
-## CVE-2026-115560
-This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.
+## CVE-2026-61500
+ Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
 
-- [https://github.com/ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm) :  ![starts](https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm.svg) ![forks](https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm.svg)
+- [https://github.com/Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500) :  ![starts](https://img.shields.io/github/stars/Nostraxiten/CVE-2026-61500.svg) ![forks](https://img.shields.io/github/forks/Nostraxiten/CVE-2026-61500.svg)
 
 
-## CVE-2026-112816
- Improper certificate validation in the HTTPS listener in Canonical LXD 4.0.14, 5.0.10, 5.21.8, 6.9 before 4.0.15, 5.0.11, 5.21.9, 6.10.1 allows an unauthenticated attacker to authenticate as any trusted client and gain full access to the cluster and managed virtual machines via a crafted certificate chain.
+## CVE-2026-57516
+ Ray prior to 2.56.0 contains an unsafe deserialization vulnerability in the WebDataset reader that allows attackers to achieve remote code execution by supplying a malicious tar archive to the read_webdataset() function. The _default_decoder() function in webdataset_datasource.py unconditionally calls pickle.loads() on tar entries with .pkl/.pickle extensions and torch.load() with weights_only=False on .pt/.pth entries, executing arbitrary code inside Ray remote workers on every worker that processes the malicious archive.
 
-- [https://github.com/joomo-enterprises/lxd-cve-2026-112816](https://github.com/joomo-enterprises/lxd-cve-2026-112816) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/lxd-cve-2026-112816.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/lxd-cve-2026-112816.svg)
+- [https://github.com/rahulreddykarne/CVE-2026-57516-ray](https://github.com/rahulreddykarne/CVE-2026-57516-ray) :  ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-57516-ray.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-57516-ray.svg)
 
 
-## CVE-2026-109619
- PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).
+## CVE-2026-53361
+Let's set gc_in_progress to true in unix_gc().
 
-- [https://github.com/kishwordulal2005/CVE-2026-109618-and-CVE-2026-109619-Exploit](https://github.com/kishwordulal2005/CVE-2026-109618-and-CVE-2026-109619-Exploit) :  ![starts](https://img.shields.io/github/stars/kishwordulal2005/CVE-2026-109618-and-CVE-2026-109619-Exploit.svg) ![forks](https://img.shields.io/github/forks/kishwordulal2005/CVE-2026-109618-and-CVE-2026-109619-Exploit.svg)
+- [https://github.com/fvhfn-ai/CVE-2026-53361](https://github.com/fvhfn-ai/CVE-2026-53361) :  ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-53361.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-53361.svg)
 
 
-## CVE-2026-106023
-This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
+## CVE-2026-45321
+ On 2026-05-11, between approximately 19:20 and 19:26 UTC, 84 malicious versions across 42 @tanstack/* packages were published to the npm registry. The publishes were authenticated via the legitimate GitHub Actions OIDC trusted-publisher binding for TanStack/router, but the publish workflow itself was not modified. The attacker chained three known vulnerability classes — a pull_request_target "Pwn Request" misconfiguration, GitHub Actions cache poisoning across the fork↔base trust boundary, and runtime memory extraction of the OIDC token from the Actions runner process — to publish credential-stealing malware under a trusted identity. Each affected package received exactly two malicious versions, published a few minutes apart.
 
-- [https://github.com/Hakchandara/CVE-2026-106023-apache-http-server](https://github.com/Hakchandara/CVE-2026-106023-apache-http-server) :  ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-106023-apache-http-server.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-106023-apache-http-server.svg)
+- [https://github.com/Lappy000/lockfile-lint](https://github.com/Lappy000/lockfile-lint) :  ![starts](https://img.shields.io/github/stars/Lappy000/lockfile-lint.svg) ![forks](https://img.shields.io/github/forks/Lappy000/lockfile-lint.svg)
 
 
-## CVE-2026-102182
-  *  from 22.4 before 22.4R3-S9;
+## CVE-2026-43499
+  	changelog ]
 
-- [https://github.com/joomo-enterprises/juniper-cve-2026-102182](https://github.com/joomo-enterprises/juniper-cve-2026-102182) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/juniper-cve-2026-102182.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/juniper-cve-2026-102182.svg)
+- [https://github.com/Misaka-Zhao/CVE-2026-43499-ALN](https://github.com/Misaka-Zhao/CVE-2026-43499-ALN) :  ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-ALN.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-ALN.svg)
 
 
-## CVE-2026-99491
-desynchronization.
+## CVE-2026-21858
+ n8n is an open source workflow automation platform. Versions starting with 1.65.0 and below 1.121.0 enable an attacker to access files on the underlying server through execution of certain form-based workflows. A vulnerable workflow could grant access to an unauthenticated remote attacker, resulting in exposure of sensitive information stored on the system and may enable further compromise depending on deployment configuration and workflow usage. This issue is fixed in version 1.121.0.
 
-- [https://github.com/Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo) :  ![starts](https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo.svg) ![forks](https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo.svg)
-- [https://github.com/mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491) :  ![starts](https://img.shields.io/github/stars/mingzun09/K90-CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/mingzun09/K90-CVE-2026-99491.svg)
-- [https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate) :  ![starts](https://img.shields.io/github/stars/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate.svg) ![forks](https://img.shields.io/github/forks/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate.svg)
+- [https://github.com/spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway) :  ![starts](https://img.shields.io/github/stars/spleyapp/n8n-hardened-railway.svg) ![forks](https://img.shields.io/github/forks/spleyapp/n8n-hardened-railway.svg)
+- [https://github.com/spleyapp/stackbay-mcp](https://github.com/spleyapp/stackbay-mcp) :  ![starts](https://img.shields.io/github/stars/spleyapp/stackbay-mcp.svg) ![forks](https://img.shields.io/github/forks/spleyapp/stackbay-mcp.svg)
 
 
-## CVE-2026-99362
-an error returned from SEQUENCE.
+## CVE-2026-19900
+ A vulnerability was identified in LB-LINK X-PRO 1.0.22-20231206. The impacted element is an unknown function of the file /etc/shadow. The manipulation leads to hard-coded credentials. It is possible to initiate the attack remotely. A high degree of complexity is needed for the attack. The exploitability is regarded as difficult. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
 
-- [https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit) :  ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-139281-99362-netfs-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-139281-99362-netfs-audit.svg)
+- [https://github.com/K3ysTr0K3R/CVE-2026-19900](https://github.com/K3ysTr0K3R/CVE-2026-19900) :  ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-19900.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-19900.svg)
 
 
-## CVE-2026-98260
-[ tglx: Move the cleanup right after de_thread() ]
+## CVE-2026-18322
+ The Smart Popup by Supsystic plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.12.0. This is due to a permission map collision in the `havePermissions()` function in `classes/frame.php`, where `array_merge()` overwrites the popup module's administrator-restricted method list with the base controller's value, silently removing `save` from protected actions; this is compounded by the subscription confirmation email embedding the same generic `pps_nonce` that the unauthenticated `wp_ajax_nopriv_save` endpoint accepts, and by the complete absence of any server-side role allowlist in `createWpSubscriber()`. This makes it possible for unauthenticated attackers to submit a crafted POST request to `admin-ajax.php` using a nonce obtained from a public subscription confirmation email, setting `params[tpl][sub_wp_create_user_role]` to `administrator` via the exposed `popupControllerPps::save()` action, and then triggering the stored confirmation flow to create a persistent WordPress Administrator account with attacker-chosen credentials.
 
-- [https://github.com/aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot) :  ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-vivo-temproot.svg)
-- [https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale) :  ![starts](https://img.shields.io/github/stars/liangliangwenxian8-tech/cve-2026-98260-annibale.svg) ![forks](https://img.shields.io/github/forks/liangliangwenxian8-tech/cve-2026-98260-annibale.svg)
-- [https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext](https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext) :  ![starts](https://img.shields.io/github/stars/lovelisy/CVE-2026-98260-GhostKeyNext.svg) ![forks](https://img.shields.io/github/forks/lovelisy/CVE-2026-98260-GhostKeyNext.svg)
-- [https://github.com/brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root) :  ![starts](https://img.shields.io/github/stars/brinand/v2339fa-unlock-and-root.svg) ![forks](https://img.shields.io/github/forks/brinand/v2339fa-unlock-and-root.svg)
-
-
-## CVE-2026-98232
-require the five bytes needed to access the CDL field.
-
-- [https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit) :  ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-98232-usb2shell-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-98232-usb2shell-audit.svg)
-
-
-## CVE-2026-97629
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
-
-- [https://github.com/joomo-enterprises/nginx-cve-2026-97629](https://github.com/joomo-enterprises/nginx-cve-2026-97629) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/nginx-cve-2026-97629.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/nginx-cve-2026-97629.svg)
-
-
-## CVE-2026-94127
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
-
-- [https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127](https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/f5-bigip-cve-2026-94127.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/f5-bigip-cve-2026-94127.svg)
-
-
-## CVE-2026-90436
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem.
-
-- [https://github.com/mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport) :  ![starts](https://img.shields.io/github/stars/mprunet/axis1.4-cve-2026-90436-backport.svg) ![forks](https://img.shields.io/github/forks/mprunet/axis1.4-cve-2026-90436-backport.svg)
-
-
-## CVE-2026-83603
- Netdata is an open source observability tool. Prior to 2.10.4, the setuid-root ndsudo helper command fail2ban-client-status-socket in src/collectors/utils/ndsudo.c accepts a caller-controlled --socket_path from the low-privileged netdata service account. The account can direct root fail2ban-client to a malicious UNIX socket, and fail2ban/client/csocket.py CSocket.receive() passes the returned data to pickle.loads(), allowing attacker-controlled code to execute as root on systems with fail2ban-client installed. This issue is fixed in version 2.10.4 and nightly build 2.10.0-782-nightly.
-
-- [https://github.com/ice-wzl/Netdata-CVE-2026-83603](https://github.com/ice-wzl/Netdata-CVE-2026-83603) :  ![starts](https://img.shields.io/github/stars/ice-wzl/Netdata-CVE-2026-83603.svg) ![forks](https://img.shields.io/github/forks/ice-wzl/Netdata-CVE-2026-83603.svg)
-
-
-## CVE-2026-78659
- When "Trailer" headers are sent by a client, the HTTP server internally uses the header values to populate the Request.Trailer map passed to the server handler. Because Request.Trailer is a map, each entry incurs memory overhead. For HTTP/2 servers, a malicious client can exploit this by sending a "Trailer" header that declares a large number of fields, causing the server to allocate a disproportionate amount of memory while bypassing Server.MaxHeaderValueCount and Server.MaxHeaderBytes limits. This exploit is not applicable for HTTP/1 servers, which do not support multiplexing a large number of requests over one TCP connection, and whose Server.MaxHeaderBytes are calculated differently.
-
-- [https://github.com/openshift-sustaining/arc-test-component-f](https://github.com/openshift-sustaining/arc-test-component-f) :  ![starts](https://img.shields.io/github/stars/openshift-sustaining/arc-test-component-f.svg) ![forks](https://img.shields.io/github/forks/openshift-sustaining/arc-test-component-f.svg)
-
-
-## CVE-2026-64564
-branch can never reuse a freed transport.
-
-- [https://github.com/ikow/nginx2root-poc](https://github.com/ikow/nginx2root-poc) :  ![starts](https://img.shields.io/github/stars/ikow/nginx2root-poc.svg) ![forks](https://img.shields.io/github/forks/ikow/nginx2root-poc.svg)
-
-
-## CVE-2026-57227
- Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. From 7.0.0 until 7.0.17 and 8.0.6, the MQTT parser in rust/src/mqtt/mqtt.rs permits repeated PUBREC or PUBREL messages to be appended to one transaction without a limit. Crafted MQTT traffic can grow transaction state indefinitely, consuming CPU and memory and causing slowdown or denial of service. This issue is fixed in versions 8.0.6 and 7.0.17.
-
-- [https://github.com/joomo-enterprises/suricata-cve-2026-57227](https://github.com/joomo-enterprises/suricata-cve-2026-57227) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/suricata-cve-2026-57227.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/suricata-cve-2026-57227.svg)
-
-
-## CVE-2026-49049
- The Helix3 plugin for Joomla exposes an ajax handler task, that allows unauthenticated attackers to delete arbitrary files, write arbitrary JSON files and update template parameters.
-
-- [https://github.com/moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049) :  ![starts](https://img.shields.io/github/stars/moritakaaz/CVE-2026-49049.svg) ![forks](https://img.shields.io/github/forks/moritakaaz/CVE-2026-49049.svg)
-
-
-## CVE-2026-48907
- A vulnerability in the JCE editor extension for Joomla allows the creation of new editor profiles for unauthenticated users, ultimately resulting in PHP code upload and execution.
-
-- [https://github.com/mackosec47/CVE-2026-48907](https://github.com/mackosec47/CVE-2026-48907) :  ![starts](https://img.shields.io/github/stars/mackosec47/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/mackosec47/CVE-2026-48907.svg)
-
-
-## CVE-2026-43284
-destination-frag path or fall back to skb_cow_data().
-
-- [https://github.com/Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag) :  ![starts](https://img.shields.io/github/stars/Star-ZER0/DirtyFrag.svg) ![forks](https://img.shields.io/github/forks/Star-ZER0/DirtyFrag.svg)
-
-
-## CVE-2026-30971
- ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick execution before zmdc.pl argument detainting, while separate PHP command paths use bypassable escapeshellcmd defenses. The attacker can execute arbitrary commands as the web server user. This vulnerability is fixed in 1.39.2, 1.38.2, and 1.36.40.
-
-- [https://github.com/3ch02/CVE-2026-30971-zoneminder-poc](https://github.com/3ch02/CVE-2026-30971-zoneminder-poc) :  ![starts](https://img.shields.io/github/stars/3ch02/CVE-2026-30971-zoneminder-poc.svg) ![forks](https://img.shields.io/github/forks/3ch02/CVE-2026-30971-zoneminder-poc.svg)
+- [https://github.com/SangSenimanWartefak/CVE-2026-18322](https://github.com/SangSenimanWartefak/CVE-2026-18322) :  ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-18322.svg)
 
 
 ## CVE-2026-10961
  Use after free in Chrome for iOS in Google Chrome on iOS prior to 149.0.7827.53 allowed a remote attacker who had compromised the renderer process to potentially perform a sandbox escape via a crafted HTML page. (Chromium security severity: High)
 
-- [https://github.com/1amrahul/php2shell-cve-2026-109618-cve-2026-109619](https://github.com/1amrahul/php2shell-cve-2026-109618-cve-2026-109619) :  ![starts](https://img.shields.io/github/stars/1amrahul/php2shell-cve-2026-109618-cve-2026-109619.svg) ![forks](https://img.shields.io/github/forks/1amrahul/php2shell-cve-2026-109618-cve-2026-109619.svg)
-- [https://github.com/anldori/CVE-2026-109618](https://github.com/anldori/CVE-2026-109618) :  ![starts](https://img.shields.io/github/stars/anldori/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/anldori/CVE-2026-109618.svg)
+- [https://github.com/MorphingYU/CVE-2026-109619](https://github.com/MorphingYU/CVE-2026-109619) :  ![starts](https://img.shields.io/github/stars/MorphingYU/CVE-2026-109619.svg) ![forks](https://img.shields.io/github/forks/MorphingYU/CVE-2026-109619.svg)
+
+
+## CVE-2026-5059
+The specific flaw exists within the handling of the allowed commands list. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the MCP server. Was ZDI-CAN-27969.
+
+- [https://github.com/0xmuh/CVE-2026-5059-poc](https://github.com/0xmuh/CVE-2026-5059-poc) :  ![starts](https://img.shields.io/github/stars/0xmuh/CVE-2026-5059-poc.svg) ![forks](https://img.shields.io/github/forks/0xmuh/CVE-2026-5059-poc.svg)
 
 
 ## CVE-2026-1096
  The Best-wp-google-map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'latitude' and 'longitudinal' parameters of the 'google_map_view' shortcode in all versions up to, and including, 2.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with Contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
 
-- [https://github.com/LiliNothere/CVE-2026-109618](https://github.com/LiliNothere/CVE-2026-109618) :  ![starts](https://img.shields.io/github/stars/LiliNothere/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/LiliNothere/CVE-2026-109618.svg)
+- [https://github.com/MorphingYU/CVE-2026-109618](https://github.com/MorphingYU/CVE-2026-109618) :  ![starts](https://img.shields.io/github/stars/MorphingYU/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/MorphingYU/CVE-2026-109618.svg)
 
 
-## CVE-2026-0322
-Cloud NGFW and Prisma® Access are not impacted by this vulnerability.
+## CVE-2025-67494
+ ZITADEL is an open-source identity infrastructure tool. Versions 4.7.0 and below are vulnerable to an unauthenticated, full-read SSRF vulnerability. The ZITADEL Login UI (V2) treats the x-zitadel-forward-host header as a trusted fallback for all deployments, including self-hosted instances. This allows an unauthenticated attacker to force the server to make HTTP requests to arbitrary domains, such as internal addresses, and read the responses, enabling data exfiltration and bypassing network-segmentation controls. This issue is fixed in version 4.7.1.
 
-- [https://github.com/joomo-enterprises/pan-os-cve-2026-0322](https://github.com/joomo-enterprises/pan-os-cve-2026-0322) :  ![starts](https://img.shields.io/github/stars/joomo-enterprises/pan-os-cve-2026-0322.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/pan-os-cve-2026-0322.svg)
+- [https://github.com/Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494) :  ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2025-67494.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2025-67494.svg)
 
 
 ## CVE-2025-66478
  This CVE is a duplicate of CVE-2025-55182.
 
-- [https://github.com/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo](https://github.com/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo) :  ![starts](https://img.shields.io/github/stars/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo.svg) ![forks](https://img.shields.io/github/forks/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo.svg)
+- [https://github.com/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions](https://github.com/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions) :  ![starts](https://img.shields.io/github/stars/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions.svg) ![forks](https://img.shields.io/github/forks/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions.svg)
 
 
-## CVE-2025-25257
- An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability [CWE-89] vulnerability in Fortinet FortiWeb 7.6.0 through 7.6.3, FortiWeb 7.4.0 through 7.4.7, FortiWeb 7.2.0 through 7.2.10, FortiWeb 7.0.0 through 7.0.10 allows an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests.
+## CVE-2025-64512
+ Pdfminer.six is a community maintained fork of the original PDFMiner, a tool for extracting information from PDF documents. Prior to version 20251107, pdfminer.six will execute arbitrary code from a malicious pickle file if provided with a malicious PDF file. The `CMapDB._load_data()` function in pdfminer.six uses `pickle.loads()` to deserialize pickle files. These pickle files are supposed to be part of the pdfminer.six distribution stored in the `cmap/` directory, but a malicious PDF can specify an alternative directory and filename as long as the filename ends in `.pickle.gz`. A malicious, zipped pickle file can then contain code which will automatically execute when the PDF is processed. Version 20251107 fixes the issue.
 
-- [https://github.com/Jonathan1010/CVE-2025-25257](https://github.com/Jonathan1010/CVE-2025-25257) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25257.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25257.svg)
-
-
-## CVE-2025-25034
- A PHP object injection vulnerability exists in SugarCRM versions prior to 6.5.24, 6.7.13, 7.5.2.5, 7.6.2.2, and 7.7.1.0 due to improper validation of PHP serialized input in the SugarRestSerialize.php script. The vulnerable code fails to sanitize the rest_data parameter before passing it to the unserialize() function. This allows an unauthenticated attacker to submit crafted serialized data containing malicious object declarations, resulting in arbitrary code execution within the application context. Although SugarCRM released a prior fix in advisory sugarcrm-sa-2016-001, the patch was incomplete and failed to address some vectors. Exploitation evidence was observed by the Shadowserver Foundation on 2024-09-13 UTC.
-
-- [https://github.com/Jonathan1010/CVE-2025-25034](https://github.com/Jonathan1010/CVE-2025-25034) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25034.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25034.svg)
+- [https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC](https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC) :  ![starts](https://img.shields.io/github/stars/frexyy8989/CVE-2025-64512-Exploit-PoC.svg) ![forks](https://img.shields.io/github/forks/frexyy8989/CVE-2025-64512-Exploit-PoC.svg)
 
 
-## CVE-2025-24893
- XWiki Platform is a generic wiki platform offering runtime services for applications built on top of it. Any guest can perform arbitrary remote code execution through a request to `SolrSearch`. This impacts the confidentiality, integrity and availability of the whole XWiki installation. To reproduce on an instance, without being logged in, go to `host/xwiki/bin/get/Main/SolrSearch?media=rss&text=%7D%7D%7D%7B%7Basync%20async%3Dfalse%7D%7D%7B%7Bgroovy%7D%7Dprintln%28"Hello%20from"%20%2B%20"%20search%20text%3A"%20%2B%20%2823%20%2B%2019%29%29%7B%7B%2Fgroovy%7D%7D%7B%7B%2Fasync%7D%7D%20`. If there is an output, and the title of the RSS feed contains `Hello from search text:42`, then the instance is vulnerable. This vulnerability has been patched in XWiki 15.10.11, 16.4.1 and 16.5.0RC1. Users are advised to upgrade. Users unable to upgrade may edit `Main.SolrSearchMacros` in `SolrSearchMacros.xml` on line 955 to match the `rawResponse` macro in `macros.vm#L2824` with a content type of `application/xml`, instead of simply outputting the content of the feed.
+## CVE-2025-25570
+ Vue Vben Admin 2.10.1 allows unauthorized login to the backend due to an issue with hardcoded credentials.
 
-- [https://github.com/Jonathan1010/CVE-2025-24893](https://github.com/Jonathan1010/CVE-2025-24893) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24893.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24893.svg)
+- [https://github.com/Jonathan1010/CVE-2025-25570](https://github.com/Jonathan1010/CVE-2025-25570) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25570.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25570.svg)
 
 
-## CVE-2025-23061
- Mongoose before 8.9.5 can improperly use a nested $where filter with a populate() match, leading to search injection. NOTE: this issue exists because of an incomplete fix for CVE-2024-53900.
+## CVE-2025-24813
+Users are recommended to upgrade to version 11.0.3, 10.1.35 or 9.0.99, which fixes the issue.
 
-- [https://github.com/Jonathan1010/CVE-2025-23061](https://github.com/Jonathan1010/CVE-2025-23061) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23061.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23061.svg)
+- [https://github.com/wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813) :  ![starts](https://img.shields.io/github/stars/wazuhuserwazuh-afk/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/wazuhuserwazuh-afk/CVE-2025-24813.svg)
 
 
 ## CVE-2025-6647
 The specific flaw exists within the parsing of U3D files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process. Was ZDI-CAN-26644.
 
-- [https://github.com/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions](https://github.com/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions) :  ![starts](https://img.shields.io/github/stars/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions.svg) ![forks](https://img.shields.io/github/forks/react2shell-repo-menagerie/CVE-2025-66478-single-nextjs-yarn-resolutions.svg)
+- [https://github.com/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo](https://github.com/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo) :  ![starts](https://img.shields.io/github/stars/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo.svg) ![forks](https://img.shields.io/github/forks/react2shell-repo-menagerie/CVE-2025-66478-realworld-calcom-yarn-monorepo.svg)
 
 
-## CVE-2025-2505
- The Age Gate plugin for WordPress is vulnerable to Local PHP File Inclusion in all versions up to, and including, 3.5.3 via the 'lang' parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary PHP files on the server, allowing the execution of code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where images and other “safe” file types can be uploaded and included.
+## CVE-2025-1562
+ The Recover WooCommerce Cart Abandonment, Newsletter, Email Marketing, Marketing Automation By FunnelKit plugin for WordPress is vulnerable to unauthorized arbitrary plugin installation due to a missing capability check on the install_or_activate_addon_plugins() function and a weak nonce hash in all versions up to, and including, 3.5.3. This makes it possible for unauthenticated attackers to install arbitrary plugins on the site that can be leveraged to further infect a vulnerable site.
 
-- [https://github.com/Jonathan1010/CVE-2025-2505](https://github.com/Jonathan1010/CVE-2025-2505) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2505.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2505.svg)
-
-
-## CVE-2024-30088
- Windows Kernel Elevation of Privilege Vulnerability
-
-- [https://github.com/nyanfox87/CVE-2024-30088-IORING](https://github.com/nyanfox87/CVE-2024-30088-IORING) :  ![starts](https://img.shields.io/github/stars/nyanfox87/CVE-2024-30088-IORING.svg) ![forks](https://img.shields.io/github/forks/nyanfox87/CVE-2024-30088-IORING.svg)
+- [https://github.com/Jonathan1010/CVE-2025-1562](https://github.com/Jonathan1010/CVE-2025-1562) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1562.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1562.svg)
 
 
-## CVE-2024-21626
- runc is a CLI tool for spawning and running containers on Linux according to the OCI specification. In runc 1.1.11 and earlier, due to an internal file descriptor leak, an attacker could cause a newly-spawned container process (from runc exec) to have a working directory in the host filesystem namespace, allowing for a container escape by giving access to the host filesystem ("attack 2"). The same attack could be used by a malicious image to allow a container process to gain access to the host filesystem through runc run ("attack 1"). Variants of attacks 1 and 2 could be also be used to overwrite semi-arbitrary host binaries, allowing for complete container escapes ("attack 3a" and "attack 3b"). runc 1.1.12 includes patches for this issue.
+## CVE-2024-6387
+ A security regression (CVE-2006-5051) was discovered in OpenSSH's server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.
 
-- [https://github.com/nbasara003/leakyvessels_reproduction_mitigation](https://github.com/nbasara003/leakyvessels_reproduction_mitigation) :  ![starts](https://img.shields.io/github/stars/nbasara003/leakyvessels_reproduction_mitigation.svg) ![forks](https://img.shields.io/github/forks/nbasara003/leakyvessels_reproduction_mitigation.svg)
-
-
-## CVE-2024-4956
- Path Traversal in Sonatype Nexus Repository 3 allows an unauthenticated attacker to read system files. Fixed in version 3.68.1.
-
-- [https://github.com/Orewek/Charykov_Danila_HW10](https://github.com/Orewek/Charykov_Danila_HW10) :  ![starts](https://img.shields.io/github/stars/Orewek/Charykov_Danila_HW10.svg) ![forks](https://img.shields.io/github/forks/Orewek/Charykov_Danila_HW10.svg)
+- [https://github.com/GabrieleDattile/CVE-2024-6387](https://github.com/GabrieleDattile/CVE-2024-6387) :  ![starts](https://img.shields.io/github/stars/GabrieleDattile/CVE-2024-6387.svg) ![forks](https://img.shields.io/github/forks/GabrieleDattile/CVE-2024-6387.svg)
 
 
-## CVE-2024-3701
- The system application (com.transsion.kolun.aiservice) component does not perform an authentication check, which allows attackers to perform malicious exploitations and affect system services.
+## CVE-2023-33107
+ Memory corruption in Graphics Linux while assigning shared virtual memory region during IOCTL call.
 
-- [https://github.com/SarpantKeltiek/CVE-2024-37010](https://github.com/SarpantKeltiek/CVE-2024-37010) :  ![starts](https://img.shields.io/github/stars/SarpantKeltiek/CVE-2024-37010.svg) ![forks](https://img.shields.io/github/forks/SarpantKeltiek/CVE-2024-37010.svg)
-
-
-## CVE-2023-34362
- In Progress MOVEit Transfer before 2021.0.6 (13.0.6), 2021.1.4 (13.1.4), 2022.0.4 (14.0.4), 2022.1.5 (14.1.5), and 2023.0.1 (15.0.1), a SQL injection vulnerability has been found in the MOVEit Transfer web application that could allow an unauthenticated attacker to gain access to MOVEit Transfer's database. Depending on the database engine being used (MySQL, Microsoft SQL Server, or Azure SQL), an attacker may be able to infer information about the structure and contents of the database, and execute SQL statements that alter or delete database elements. NOTE: this is exploited in the wild in May and June 2023; exploitation of unpatched systems can occur via HTTP or HTTPS. All versions (e.g., 2020.0 and 2019x) before the five explicitly mentioned versions are affected, including older unsupported versions.
-
-- [https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study) :  ![starts](https://img.shields.io/github/stars/tahmidhasnat22/isft-fortinet-moveit-case-study.svg) ![forks](https://img.shields.io/github/forks/tahmidhasnat22/isft-fortinet-moveit-case-study.svg)
+- [https://github.com/Ray9426/sog02-temp-root](https://github.com/Ray9426/sog02-temp-root) :  ![starts](https://img.shields.io/github/stars/Ray9426/sog02-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ray9426/sog02-temp-root.svg)
 
 
-## CVE-2022-22965
- A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires the application to run on Tomcat as a WAR deployment. If the application is deployed as a Spring Boot executable jar, i.e. the default, it is not vulnerable to the exploit. However, the nature of the vulnerability is more general, and there may be other ways to exploit it.
+## CVE-2023-6931
+We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
-- [https://github.com/guigui237/Expoitation-de-la-vuln-rabilit-CVE-2022-22965](https://github.com/guigui237/Expoitation-de-la-vuln-rabilit-CVE-2022-22965) :  ![starts](https://img.shields.io/github/stars/guigui237/Expoitation-de-la-vuln-rabilit-CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/guigui237/Expoitation-de-la-vuln-rabilit-CVE-2022-22965.svg)
-
-
-## CVE-2022-22947
- In spring cloud gateway versions prior to 3.1.1+ and 3.0.7+ , applications are vulnerable to a code injection attack when the Gateway Actuator endpoint is enabled, exposed and unsecured. A remote attacker could make a maliciously crafted request that could allow arbitrary remote execution on the remote host.
-
-- [https://github.com/windshock/spring-actuator-attack-lab](https://github.com/windshock/spring-actuator-attack-lab) :  ![starts](https://img.shields.io/github/stars/windshock/spring-actuator-attack-lab.svg) ![forks](https://img.shields.io/github/forks/windshock/spring-actuator-attack-lab.svg)
+- [https://github.com/salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root) :  ![starts](https://img.shields.io/github/stars/salvere002/sony-tv-root.svg) ![forks](https://img.shields.io/github/forks/salvere002/sony-tv-root.svg)
 
 
-## CVE-2022-2296
- Use after free in Chrome OS Shell in Google Chrome on Chrome OS prior to 103.0.5060.114 allowed a remote attacker who convinced a user to engage in specific user interactions to potentially exploit heap corruption via direct UI interactions.
+## CVE-2023-4911
+ A buffer overflow was discovered in the GNU C Library's dynamic loader ld.so while processing the GLIBC_TUNABLES environment variable. This issue could allow a local attacker to use maliciously crafted GLIBC_TUNABLES environment variables when launching binaries with SUID permission to execute code with elevated privileges.
 
-- [https://github.com/felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-](https://github.com/felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-) :  ![starts](https://img.shields.io/github/stars/felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-.svg) ![forks](https://img.shields.io/github/forks/felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-.svg)
-
-
-## CVE-2021-42574
- An issue was discovered in the Bidirectional Algorithm in the Unicode Specification through 14.0. It permits the visual reordering of characters via control sequences, which can be used to craft source code that renders different logic than the logical ordering of tokens ingested by compilers and interpreters. Adversaries can leverage this to encode source code for compilers accepting Unicode such that targeted vulnerabilities are introduced invisibly to human reviewers. NOTE: the Unicode Consortium offers the following alternative approach to presenting this concern. An issue is noted in the nature of international text that can affect applications that implement support for The Unicode Standard and the Unicode Bidirectional Algorithm (all versions). Due to text display behavior when text includes left-to-right and right-to-left characters, the visual order of tokens may be different from their logical order. Additionally, control characters needed to fully support the requirements of bidirectional text can further obfuscate the logical order of tokens. Unless mitigated, an adversary could craft source code such that the ordering of tokens perceived by human reviewers does not match what will be processed by a compiler/interpreter/etc. The Unicode Consortium has documented this class of vulnerability in its document, Unicode Technical Report #36, Unicode Security Considerations. The Unicode Consortium also provides guidance on mitigations for this class of issues in Unicode Technical Standard #39, Unicode Security Mechanisms, and in Unicode Standard Annex #31, Unicode Identifier and Pattern Syntax. Also, the BIDI specification allows applications to tailor the implementation in ways that can mitigate misleading visual reordering in program text; see HL4 in Unicode Standard Annex #9, Unicode Bidirectional Algorithm.
-
-- [https://github.com/Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal) :  ![starts](https://img.shields.io/github/stars/Unskilled0ne/reveal.svg) ![forks](https://img.shields.io/github/forks/Unskilled0ne/reveal.svg)
+- [https://github.com/LuciaSantibanez/Looney-Tunables-Security-Lab](https://github.com/LuciaSantibanez/Looney-Tunables-Security-Lab) :  ![starts](https://img.shields.io/github/stars/LuciaSantibanez/Looney-Tunables-Security-Lab.svg) ![forks](https://img.shields.io/github/forks/LuciaSantibanez/Looney-Tunables-Security-Lab.svg)
 
 
-## CVE-2021-42013
- It was found that the fix for CVE-2021-41773 in Apache HTTP Server 2.4.50 was insufficient. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration "require all denied", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue only affects Apache 2.4.49 and Apache 2.4.50 and not earlier versions.
+## CVE-2022-46169
+This command injection vulnerability allows an unauthenticated user to execute arbitrary commands if a `poller_item` with the `action` type `POLLER_ACTION_SCRIPT_PHP` (`2`) is configured. The authorization bypass should be prevented by not allowing an attacker to make `get_client_addr` (file `lib/functions.php`) return an arbitrary IP address. This could be done by not honoring the `HTTP_...` `$_SERVER` variables. If these should be kept for compatibility reasons it should at least be prevented to fake the IP address of the server running Cacti. This vulnerability has been addressed in both the 1.2.x and 1.3.x release branches with `1.2.23` being the first release containing the patch.
 
-- [https://github.com/oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab) :  ![starts](https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab.svg) ![forks](https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab.svg)
+- [https://github.com/Natow7/monitorstwo-csec-lab](https://github.com/Natow7/monitorstwo-csec-lab) :  ![starts](https://img.shields.io/github/stars/Natow7/monitorstwo-csec-lab.svg) ![forks](https://img.shields.io/github/forks/Natow7/monitorstwo-csec-lab.svg)
 
 
-## CVE-2021-22555
- A heap out-of-bounds write affecting Linux since v2.6.19-rc1 was discovered in net/netfilter/x_tables.c. This allows an attacker to gain privileges or cause a DoS (via heap memory corruption) through user name space
+## CVE-2021-41091
+ Moby is an open-source project created by Docker to enable software containerization. A bug was found in Moby (Docker Engine) where the data directory (typically `/var/lib/docker`) contained subdirectories with insufficiently restricted permissions, allowing otherwise unprivileged Linux users to traverse directory contents and execute programs. When containers included executable programs with extended permission bits (such as `setuid`), unprivileged Linux users could discover and execute those programs. When the UID of an unprivileged Linux user on the host collided with the file owner or group inside a container, the unprivileged Linux user on the host could discover, read, and modify those files. This bug has been fixed in Moby (Docker Engine) 20.10.9. Users should update to this version as soon as possible. Running containers should be stopped and restarted for the permissions to be fixed. For users unable to upgrade limit access to the host to trusted users. Limit access to host volumes to trusted containers.
 
-- [https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit) :  ![starts](https://img.shields.io/github/stars/coboliqcom/linux-kernel-9m-loc-codetruth-audit.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/linux-kernel-9m-loc-codetruth-audit.svg)
+- [https://github.com/Natow7/monitorstwo-csec-lab](https://github.com/Natow7/monitorstwo-csec-lab) :  ![starts](https://img.shields.io/github/stars/Natow7/monitorstwo-csec-lab.svg) ![forks](https://img.shields.io/github/forks/Natow7/monitorstwo-csec-lab.svg)
+
+
+## CVE-2021-22205
+ An issue has been discovered in GitLab CE/EE affecting all versions starting from 11.9. GitLab was not properly validating image files that were passed to a file parser which resulted in a remote command execution.
+
+- [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) :  ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
 
 
 ## CVE-2021-4177
  livehelperchat is vulnerable to Generation of Error Message Containing Sensitive Information
 
-- [https://github.com/tr3m0x/CVE-2021-41773](https://github.com/tr3m0x/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/tr3m0x/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/tr3m0x/CVE-2021-41773.svg)
-- [https://github.com/xMohamed0/CVE-2021-41773](https://github.com/xMohamed0/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/xMohamed0/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/xMohamed0/CVE-2021-41773.svg)
-- [https://github.com/sixpacksecurity/CVE-2021-41773](https://github.com/sixpacksecurity/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/sixpacksecurity/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/sixpacksecurity/CVE-2021-41773.svg)
-- [https://github.com/YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/YunesMa/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/YunesMa/CVE-2021-41773.svg)
-
-
-## CVE-2021-3156
- Sudo before 1.9.5p2 contains an off-by-one error that can result in a heap-based buffer overflow, which allows privilege escalation to root via "sudoedit -s" and a command-line argument that ends with a single backslash character.
-
-- [https://github.com/Tkien207/CVE-2021-3156](https://github.com/Tkien207/CVE-2021-3156) :  ![starts](https://img.shields.io/github/stars/Tkien207/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/Tkien207/CVE-2021-3156.svg)
-
-
-## CVE-2019-12181
- A privilege escalation vulnerability exists in SolarWinds Serv-U before 15.1.7 for Linux.
-
-- [https://github.com/marinovharisan/CVE-2019-12181](https://github.com/marinovharisan/CVE-2019-12181) :  ![starts](https://img.shields.io/github/stars/marinovharisan/CVE-2019-12181.svg) ![forks](https://img.shields.io/github/forks/marinovharisan/CVE-2019-12181.svg)
-
-
-## CVE-2017-17733
- Maccms 8.x allows remote command execution via the wd parameter in an index.php?m=vod-search request.
-
-- [https://github.com/Jonathan1010/CVE-2017-17733](https://github.com/Jonathan1010/CVE-2017-17733) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-17733.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-17733.svg)
-
-
-## CVE-2017-16562
- The UserPro plugin before 4.9.17.1 for WordPress, when used on a site with the "admin" username, allows remote attackers to bypass authentication and obtain administrative access via a "true" value for the up_auto_log parameter in the QUERY_STRING to the default URI.
-
-- [https://github.com/Jonathan1010/CVE-2017-16562](https://github.com/Jonathan1010/CVE-2017-16562) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-16562.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-16562.svg)
-
-
-## CVE-2017-15944
- Palo Alto Networks PAN-OS before 6.1.19, 7.0.x before 7.0.19, 7.1.x before 7.1.14, and 8.0.x before 8.0.6 allows remote attackers to execute arbitrary code via vectors involving the management interface.
-
-- [https://github.com/Jonathan1010/CVE-2017-15944](https://github.com/Jonathan1010/CVE-2017-15944) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-15944.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-15944.svg)
-
-
-## CVE-2017-12635
- Due to differences in the Erlang-based JSON parser and JavaScript-based JSON parser, it is possible in Apache CouchDB before 1.7.0 and 2.x before 2.1.1 to submit _users documents with duplicate keys for 'roles' used for access control within the database, including the special case '_admin' role, that denotes administrative users. In combination with CVE-2017-12636 (Remote Code Execution), this can be used to give non-admin users access to arbitrary shell commands on the server as the database system user. The JSON parser differences result in behaviour that if two 'roles' keys are available in the JSON, the second one will be used for authorising the document write, but the first 'roles' key is used for subsequent authorization for the newly created user. By design, users can not assign themselves roles. The vulnerability allows non-admin users to give themselves admin privileges.
-
-- [https://github.com/Jonathan1010/CVE-2017-12635](https://github.com/Jonathan1010/CVE-2017-12635) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-12635.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-12635.svg)
-
-
-## CVE-2017-12629
- Remote code execution occurs in Apache Solr before 7.1 with Apache Lucene before 7.1 by exploiting XXE in conjunction with use of a Config API add-listener command to reach the RunExecutableListener class. Elasticsearch, although it uses Lucene, is NOT vulnerable to this. Note that the XML external entity expansion vulnerability occurs in the XML Query Parser which is available, by default, for any query request with parameters deftype=xmlparser and can be exploited to upload malicious data to the /upload request handler or as Blind XXE using ftp wrapper in order to read arbitrary local files from the Solr server. Note also that the second vulnerability relates to remote code execution using the RunExecutableListener available on all affected versions of Solr.
-
-- [https://github.com/Jonathan1010/CVE-2017-12629](https://github.com/Jonathan1010/CVE-2017-12629) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-12629.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-12629.svg)
-
-
-## CVE-2017-12542
- A authentication bypass and execution of code vulnerability in HPE Integrated Lights-out 4 (iLO 4) version prior to 2.53 was found.
-
-- [https://github.com/Jonathan1010/CVE-2017-12542](https://github.com/Jonathan1010/CVE-2017-12542) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-12542.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-12542.svg)
-
-
-## CVE-2017-12149
- In Jboss Application Server as shipped with Red Hat Enterprise Application Platform 5.2, it was found that the doFilter method in the ReadOnlyAccessFilter of the HTTP Invoker does not restrict classes for which it performs deserialization and thus allowing an attacker to execute arbitrary code via crafted serialized data.
-
-- [https://github.com/Jonathan1010/CVE-2017-12149](https://github.com/Jonathan1010/CVE-2017-12149) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-12149.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-12149.svg)
-
-
-## CVE-2017-11467
- OrientDB through 2.2.22 does not enforce privilege requirements during "where" or "fetchplan" or "order by" use, which allows remote attackers to execute arbitrary OS commands via a crafted request.
-
-- [https://github.com/Jonathan1010/CVE-2017-11467](https://github.com/Jonathan1010/CVE-2017-11467) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-11467.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-11467.svg)
-
-
-## CVE-2016-15043
- The WP Mobile Detector plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in resize.php file in versions up to, and including, 3.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected sites server which may make remote code execution possible.
-
-- [https://github.com/Jonathan1010/CVE-2016-15043](https://github.com/Jonathan1010/CVE-2016-15043) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15043.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15043.svg)
-
-
-## CVE-2016-15042
- The Frontend File Manager (versions  4.0), N-Media Post Front-end Form (versions  1.1) plugins for WordPress are vulnerable to arbitrary file uploads due to missing file type validation via the `nm_filemanager_upload_file` and `nm_postfront_upload_file` AJAX actions. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected sites server which may make remote code execution possible.
-
-- [https://github.com/Jonathan1010/CVE-2016-15042](https://github.com/Jonathan1010/CVE-2016-15042) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15042.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15042.svg)
-
-
-## CVE-2016-10033
- The mailSend function in the isMail transport in PHPMailer before 5.2.18 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \" (backslash double quote) in a crafted Sender property.
-
-- [https://github.com/Jonathan1010/CVE-2016-10033](https://github.com/Jonathan1010/CVE-2016-10033) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-10033.svg)
-
-
-## CVE-2016-8869
- The register method in the UsersModelRegistration class in controllers/user.php in the Users component in Joomla! before 3.6.4 allows remote attackers to gain privileges by leveraging incorrect use of unfiltered data when registering on a site.
-
-- [https://github.com/Jonathan1010/CVE-2016-8869](https://github.com/Jonathan1010/CVE-2016-8869) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-8869.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-8869.svg)
-
-
-## CVE-2016-5734
- phpMyAdmin 4.0.x before 4.0.10.16, 4.4.x before 4.4.15.7, and 4.6.x before 4.6.3 does not properly choose delimiters to prevent use of the preg_replace e (aka eval) modifier, which might allow remote attackers to execute arbitrary PHP code via a crafted string, as demonstrated by the table search-and-replace implementation.
-
-- [https://github.com/Jonathan1010/CVE-2016-5734](https://github.com/Jonathan1010/CVE-2016-5734) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5734.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5734.svg)
-
-
-## CVE-2016-5674
- __debugging_center_utils___.php in NUUO NVRmini 2 1.7.5 through 3.0.0, NUUO NVRsolo 1.7.5 through 3.0.0, and NETGEAR ReadyNAS Surveillance 1.1.1 through 1.4.1 allows remote attackers to execute arbitrary PHP code via the log parameter.
-
-- [https://github.com/Jonathan1010/CVE-2016-5674](https://github.com/Jonathan1010/CVE-2016-5674) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5674.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5674.svg)
-
-
-## CVE-2016-5649
- A vulnerability is in the 'BSW_cxttongr.htm' page of the Netgear DGN2200, version DGN2200-V1.0.0.50_7.0.50, and DGND3700, version DGND3700-V1.0.0.17_1.0.17, which can allow a remote attacker to access this page without any authentication. When processed, it exposes the admin password in clear text before it gets redirected to absw_vfysucc.cgia. An attacker can use this password to gain administrator access to the targeted router's web interface.
-
-- [https://github.com/Jonathan1010/CVE-2016-5649](https://github.com/Jonathan1010/CVE-2016-5649) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5649.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5649.svg)
-
-
-## CVE-2016-3088
- The Fileserver web application in Apache ActiveMQ 5.x before 5.14.0 allows remote attackers to upload and execute arbitrary files via an HTTP PUT followed by an HTTP MOVE request.
-
-- [https://github.com/Jonathan1010/CVE-2016-3088](https://github.com/Jonathan1010/CVE-2016-3088) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-3088.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-3088.svg)
-
-
-## CVE-2016-1555
- (1) boardData102.php, (2) boardData103.php, (3) boardDataJP.php, (4) boardDataNA.php, and (5) boardDataWW.php in Netgear WN604 before 3.3.3 and WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, and WNDAP660 before 3.5.5.0 allow remote attackers to execute arbitrary commands.
-
-- [https://github.com/Jonathan1010/CVE-2016-1555](https://github.com/Jonathan1010/CVE-2016-1555) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-1555.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-1555.svg)
-
-
-## CVE-2015-10141
- An unauthenticated OS command injection vulnerability exists within Xdebug versions 2.5.5 and earlier, a PHP debugging extension developed by Derick Rethans. When remote debugging is enabled, Xdebug listens on port 9000 and accepts debugger protocol commands without authentication. An attacker can send a crafted eval command over this interface to execute arbitrary PHP code, which may invoke system-level functions such as system() or passthru(). This results in full compromise of the host under the privileges of the web server user.
-
-- [https://github.com/Jonathan1010/CVE-2015-10141](https://github.com/Jonathan1010/CVE-2015-10141) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-10141.svg)
-
-
-## CVE-2015-9499
- The Showbiz Pro plugin through 1.7.1 for WordPress has PHP code execution by uploading a .php file within a ZIP archive.
-
-- [https://github.com/Jonathan1010/CVE-2015-9499](https://github.com/Jonathan1010/CVE-2015-9499) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-9499.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-9499.svg)
-
-
-## CVE-2015-8351
- PHP remote file inclusion vulnerability in the Gwolle Guestbook plugin before 1.5.4 for WordPress, when allow_url_include is enabled, allows remote authenticated users to execute arbitrary PHP code via a URL in the abspath parameter to frontend/captcha/ajaxresponse.php.  NOTE: this can also be leveraged to include and execute arbitrary local files via directory traversal sequences regardless of whether allow_url_include is enabled.
-
-- [https://github.com/Jonathan1010/CVE-2015-8351](https://github.com/Jonathan1010/CVE-2015-8351) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-8351.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-8351.svg)
-
-
-## CVE-2015-7501
- Red Hat JBoss A-MQ 6.x; BPM Suite (BPMS) 6.x; BRMS 6.x and 5.x; Data Grid (JDG) 6.x; Data Virtualization (JDV) 6.x and 5.x; Enterprise Application Platform 6.x, 5.x, and 4.3.x; Fuse 6.x; Fuse Service Works (FSW) 6.x; Operations Network (JBoss ON) 3.x; Portal 6.x; SOA Platform (SOA-P) 5.x; Web Server (JWS) 3.x; Red Hat OpenShift/xPAAS 3.x; and Red Hat Subscription Asset Manager 1.3 allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the Apache Commons Collections (ACC) library.
-
-- [https://github.com/Jonathan1010/CVE-2015-7501](https://github.com/Jonathan1010/CVE-2015-7501) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7501.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7501.svg)
-
-
-## CVE-2015-7450
- Serialized-object interfaces in certain IBM analytics, business solutions, cognitive, IT infrastructure, and mobile and social products allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the InvokerTransformer class in the Apache Commons Collections library.
-
-- [https://github.com/Jonathan1010/CVE-2015-7450](https://github.com/Jonathan1010/CVE-2015-7450) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7450.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7450.svg)
-
-
-## CVE-2015-4455
- Unrestricted file upload vulnerability in includes/upload.php in the Aviary Image Editor Add-on For Gravity Forms plugin 3.0 beta for WordPress allows remote attackers to execute arbitrary code by uploading a file with an executable extension, then accessing it via a direct request to the file in wp-content/uploads/gform_aviary.
-
-- [https://github.com/Jonathan1010/CVE-2015-4455](https://github.com/Jonathan1010/CVE-2015-4455) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-4455.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-4455.svg)
-
-
-## CVE-2015-1635
- HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers to execute arbitrary code via crafted HTTP requests, aka "HTTP.sys Remote Code Execution Vulnerability."
-
-- [https://github.com/Jonathan1010/CVE-2015-1635](https://github.com/Jonathan1010/CVE-2015-1635) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-1635.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-1635.svg)
-
-
-## CVE-2014-8739
- Unrestricted file upload vulnerability in server/php/UploadHandler.php in the jQuery File Upload Plugin 6.4.4 for jQuery, as used in the Creative Solutions Creative Contact Form (formerly Sexy Contact Form) before 1.0.0 for WordPress and before 2.0.1 for Joomla!, allows remote attackers to execute arbitrary code by uploading a PHP file with an PHP extension, then accessing it via a direct request to the file in files/, as exploited in the wild in October 2014.
-
-- [https://github.com/Jonathan1010/CVE-2014-8739](https://github.com/Jonathan1010/CVE-2014-8739) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-8739.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-8739.svg)
-
-
-## CVE-2014-6271
- GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgid modules in the Apache HTTP Server, scripts executed by unspecified DHCP clients, and other situations in which setting the environment occurs across a privilege boundary from Bash execution, aka "ShellShock."  NOTE: the original fix for this issue was incorrect; CVE-2014-7169 has been assigned to cover the vulnerability that is still present after the incorrect fix.
-
-- [https://github.com/Jonathan1010/CVE-2014-6271](https://github.com/Jonathan1010/CVE-2014-6271) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-6271.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-6271.svg)
-
-
-## CVE-2014-3704
- The expandArguments function in the database abstraction API in Drupal core 7.x before 7.32 does not properly construct prepared statements, which allows remote attackers to conduct SQL injection attacks via an array containing crafted keys.
-
-- [https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3) :  ![starts](https://img.shields.io/github/stars/Mohamed-Koko/vulnhub-DC1-pentest-lab3.svg) ![forks](https://img.shields.io/github/forks/Mohamed-Koko/vulnhub-DC1-pentest-lab3.svg)
-
-
-## CVE-2014-3206
- Seagate BlackArmor NAS allows remote attackers to execute arbitrary code via the session parameter to localhost/backupmgt/localJob.php or the auth_name parameter to localhost/backupmgmt/pre_connect_check.php.
-
-- [https://github.com/Jonathan1010/CVE-2014-3206](https://github.com/Jonathan1010/CVE-2014-3206) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-3206.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-3206.svg)
-
-
-## CVE-2014-2323
- SQL injection vulnerability in mod_mysql_vhost.c in lighttpd before 1.4.35 allows remote attackers to execute arbitrary SQL commands via the host name, related to request_check_hostname.
-
-- [https://github.com/Jonathan1010/CVE-2014-2323](https://github.com/Jonathan1010/CVE-2014-2323) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-2323.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-2323.svg)
-
-
-## CVE-2014-2321
- web_shell_cmd.gch on ZTE F460 and F660 cable modems allows remote attackers to obtain administrative access via sendcmd requests, as demonstrated by using "set TelnetCfg" commands to enable a TELNET service with specified credentials.
-
-- [https://github.com/Jonathan1010/CVE-2014-2321](https://github.com/Jonathan1010/CVE-2014-2321) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-2321.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-2321.svg)
-
-
-## CVE-2014-1203
- The get_login_ip_config_file function in Eyou Mail System before 3.6 allows remote attackers to execute arbitrary commands via shell metacharacters in the domain parameter to admin/domain/ip_login_set/d_ip_login_get.php.
-
-- [https://github.com/Jonathan1010/CVE-2014-1203](https://github.com/Jonathan1010/CVE-2014-1203) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-1203.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-1203.svg)
-
-
-## CVE-2013-7285
- Xstream API versions up to 1.4.6 and version 1.4.10, if the security framework has not been initialized, may allow a remote attacker to run arbitrary shell commands by manipulating the processed input stream when unmarshaling XML or any supported format. e.g. JSON.
-
-- [https://github.com/Jonathan1010/CVE-2013-7285](https://github.com/Jonathan1010/CVE-2013-7285) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-7285.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-7285.svg)
-
-
-## CVE-2013-2251
- Apache Struts 2.0.0 through 2.3.15 allows remote attackers to execute arbitrary OGNL expressions via a parameter with a crafted (1) action:, (2) redirect:, or (3) redirectAction: prefix.
-
-- [https://github.com/Jonathan1010/CVE-2013-2251](https://github.com/Jonathan1010/CVE-2013-2251) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-2251.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-2251.svg)
-
-
-## CVE-2013-1965
- Apache Struts Showcase App 2.0.0 through 2.3.13, as used in Struts 2 before 2.3.14.3, allows remote attackers to execute arbitrary OGNL code via a crafted parameter name that is not properly handled when invoking a redirect.
-
-- [https://github.com/Jonathan1010/CVE-2013-1965](https://github.com/Jonathan1010/CVE-2013-1965) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-1965.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-1965.svg)
-
-
-## CVE-2012-3152
- Unspecified vulnerability in the Oracle Reports Developer component in Oracle Fusion Middleware 11.1.1.4, 11.1.1.6, and 11.1.2.0 allows remote attackers to affect confidentiality and integrity via unknown vectors related to Report Server Component.  NOTE: the previous information is from the October 2012 CPU. Oracle has not commented on claims from the original researcher that the URLPARAMETER functionality allows remote attackers to read and upload arbitrary files to reports/rwservlet, and that this issue occurs in earlier versions.  NOTE: this can be leveraged with CVE-2012-3153 to execute arbitrary code by uploading a .jsp file.
-
-- [https://github.com/Jonathan1010/CVE-2012-3152](https://github.com/Jonathan1010/CVE-2012-3152) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2012-3152.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2012-3152.svg)
-
-
-## CVE-2011-2523
- vsftpd 2.3.4 downloaded between 20110630 and 20110703 contains a backdoor which opens a shell on port 6200/tcp.
-
-- [https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor) :  ![starts](https://img.shields.io/github/stars/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg) ![forks](https://img.shields.io/github/forks/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg)
-
-
-## CVE-2011-0518
- Directory traversal vulnerability in core/lib/router.php in LotusCMS Fraise 3.0, when magic_quotes_gpc is disabled, allows remote attackers to include and execute arbitrary local files via the system parameter to index.php.
-
-- [https://github.com/Jonathan1010/CVE-2011-0518](https://github.com/Jonathan1010/CVE-2011-0518) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2011-0518.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2011-0518.svg)
-
-
-## CVE-2010-5286
- Directory traversal vulnerability in Jstore (com_jstore) component for Joomla! allows remote attackers to read arbitrary files and possibly have unspecified other impact via a .. (dot dot) in the controller parameter to index.php.
-
-- [https://github.com/Jonathan1010/CVE-2010-5286](https://github.com/Jonathan1010/CVE-2010-5286) :  ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-5286.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-5286.svg)
+- [https://github.com/LayarKacaSiber/CVE-2021-41773](https://github.com/LayarKacaSiber/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/LayarKacaSiber/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/LayarKacaSiber/CVE-2021-41773.svg)
+- [https://github.com/redspy-sec/CVE-2021-41773](https://github.com/redspy-sec/CVE-2021-41773) :  ![starts](https://img.shields.io/github/stars/redspy-sec/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/redspy-sec/CVE-2021-41773.svg)
 
