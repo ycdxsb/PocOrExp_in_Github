@@ -68,6 +68,8 @@
 
 - [https://github.com/requiempentest/-exploit-check-CVE-2013-5211](https://github.com/requiempentest/-exploit-check-CVE-2013-5211) : ![starts](https://img.shields.io/github/stars/requiempentest/-exploit-check-CVE-2013-5211.svg) ![forks](https://img.shields.io/github/forks/requiempentest/-exploit-check-CVE-2013-5211.svg)
 
+- [https://github.com/BegdeBekir/NTPAudit](https://github.com/BegdeBekir/NTPAudit) : ![starts](https://img.shields.io/github/stars/BegdeBekir/NTPAudit.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/NTPAudit.svg)
+
 ## CVE-2013-5065
  NDProxy.sys in the kernel in Microsoft Windows XP SP2 and SP3 and Server 2003 SP2 allows local users to gain privileges via a crafted application, as exploited in the wild in November 2013.
 
