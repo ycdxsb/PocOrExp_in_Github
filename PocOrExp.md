@@ -118417,8 +118417,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 ## CVE-2013-7285
  Xstream API versions up to 1.4.6 and version 1.4.10, if the security framework has not been initialized, may allow a remote attacker to run arbitrary shell commands by manipulating the processed input stream when unmarshaling XML or any supported format. e.g. JSON.
 
-- [https://github.com/Jonathan1010/CVE-2013-7285](https://github.com/Jonathan1010/CVE-2013-7285) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-7285.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-7285.svg)
-
 - [https://github.com/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6](https://github.com/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6) : ![starts](https://img.shields.io/github/stars/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6.svg)
 
 ## CVE-2013-6987
@@ -118678,8 +118676,6 @@ Exploitation of this vulnerability requires that a user or application run or in
 ## CVE-2013-2251
  Apache Struts 2.0.0 through 2.3.15 allows remote attackers to execute arbitrary OGNL expressions via a parameter with a crafted (1) action:, (2) redirect:, or (3) redirectAction: prefix.
 
-- [https://github.com/Jonathan1010/CVE-2013-2251](https://github.com/Jonathan1010/CVE-2013-2251) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-2251.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-2251.svg)
-
 - [https://github.com/nth347/struts2-CVE-2013-2251](https://github.com/nth347/struts2-CVE-2013-2251) : ![starts](https://img.shields.io/github/stars/nth347/struts2-CVE-2013-2251.svg) ![forks](https://img.shields.io/github/forks/nth347/struts2-CVE-2013-2251.svg)
 
 ## CVE-2013-2217
@@ -118763,8 +118759,6 @@ Exploitation of this vulnerability requires that a user or application run or in
  Apache Struts Showcase App 2.0.0 through 2.3.13, as used in Struts 2 before 2.3.14.3, allows remote attackers to execute arbitrary OGNL code via a crafted parameter name that is not properly handled when invoking a redirect.
 
 - [https://github.com/cinno/CVE-2013-1965](https://github.com/cinno/CVE-2013-1965) : ![starts](https://img.shields.io/github/stars/cinno/CVE-2013-1965.svg) ![forks](https://img.shields.io/github/forks/cinno/CVE-2013-1965.svg)
-
-- [https://github.com/Jonathan1010/CVE-2013-1965](https://github.com/Jonathan1010/CVE-2013-1965) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-1965.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-1965.svg)
 
 ## CVE-2013-1814
  The users/get program in the User RPC API in Apache Rave 0.11 through 0.20 allows remote authenticated users to obtain sensitive information about all user accounts via the offset parameter, as demonstrated by discovering password hashes in the password field of a response.
@@ -118859,9 +118853,9 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/oxben10/CVE-2013-0156](https://github.com/oxben10/CVE-2013-0156) : ![starts](https://img.shields.io/github/stars/oxben10/CVE-2013-0156.svg) ![forks](https://img.shields.io/github/forks/oxben10/CVE-2013-0156.svg)
 
-- [https://github.com/7s26simon/CVE-2013-0156](https://github.com/7s26simon/CVE-2013-0156) : ![starts](https://img.shields.io/github/stars/7s26simon/CVE-2013-0156.svg) ![forks](https://img.shields.io/github/forks/7s26simon/CVE-2013-0156.svg)
-
 - [https://github.com/R3dKn33-zz/CVE-2013-0156](https://github.com/R3dKn33-zz/CVE-2013-0156) : ![starts](https://img.shields.io/github/stars/R3dKn33-zz/CVE-2013-0156.svg) ![forks](https://img.shields.io/github/forks/R3dKn33-zz/CVE-2013-0156.svg)
+
+- [https://github.com/7s26simon/CVE-2013-0156](https://github.com/7s26simon/CVE-2013-0156) : ![starts](https://img.shields.io/github/stars/7s26simon/CVE-2013-0156.svg) ![forks](https://img.shields.io/github/forks/7s26simon/CVE-2013-0156.svg)
 
 - [https://github.com/terracatta/name_reverser](https://github.com/terracatta/name_reverser) : ![starts](https://img.shields.io/github/stars/terracatta/name_reverser.svg) ![forks](https://img.shields.io/github/forks/terracatta/name_reverser.svg)
 
