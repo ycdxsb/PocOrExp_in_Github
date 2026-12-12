@@ -119011,8 +119011,6 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/abq0/rwsploit](https://github.com/abq0/rwsploit) : ![starts](https://img.shields.io/github/stars/abq0/rwsploit.svg) ![forks](https://img.shields.io/github/forks/abq0/rwsploit.svg)
 
-- [https://github.com/Jonathan1010/CVE-2012-3152](https://github.com/Jonathan1010/CVE-2012-3152) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2012-3152.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2012-3152.svg)
-
 ## CVE-2012-3137
  The authentication protocol in Oracle Database Server 10.2.0.3, 10.2.0.4, 10.2.0.5, 11.1.0.7, 11.2.0.2, and 11.2.0.3 allows remote attackers to obtain the session key and salt for arbitrary users, which leaks information about the cryptographic hash and makes it easier to conduct brute force password guessing attacks, aka "stealth password cracking vulnerability."
 
@@ -119051,9 +119049,9 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/wizardy0ga/CVE_2012-2982](https://github.com/wizardy0ga/CVE_2012-2982) : ![starts](https://img.shields.io/github/stars/wizardy0ga/CVE_2012-2982.svg) ![forks](https://img.shields.io/github/forks/wizardy0ga/CVE_2012-2982.svg)
 
-- [https://github.com/varppi/CVE-2012-2982](https://github.com/varppi/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/varppi/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/varppi/CVE-2012-2982.svg)
-
 - [https://github.com/boriitoo/CVE-2012-2982](https://github.com/boriitoo/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/boriitoo/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/boriitoo/CVE-2012-2982.svg)
+
+- [https://github.com/varppi/CVE-2012-2982](https://github.com/varppi/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/varppi/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/varppi/CVE-2012-2982.svg)
 
 - [https://github.com/Shadow-Spinner/CVE-2012-2982_python](https://github.com/Shadow-Spinner/CVE-2012-2982_python) : ![starts](https://img.shields.io/github/stars/Shadow-Spinner/CVE-2012-2982_python.svg) ![forks](https://img.shields.io/github/forks/Shadow-Spinner/CVE-2012-2982_python.svg)
 
