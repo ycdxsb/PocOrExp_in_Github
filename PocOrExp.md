@@ -116123,8 +116123,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/D3Ext/CVE-2015-10141](https://github.com/D3Ext/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/D3Ext/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/D3Ext/CVE-2015-10141.svg)
 
-- [https://github.com/Jonathan1010/CVE-2015-10141](https://github.com/Jonathan1010/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-10141.svg)
-
 - [https://github.com/K3ysTr0K3R/CVE-2015-10141](https://github.com/K3ysTr0K3R/CVE-2015-10141) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2015-10141.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2015-10141.svg)
 
 - [https://github.com/n0m4d22/PoC-CVE-2015-10141-Xdebug](https://github.com/n0m4d22/PoC-CVE-2015-10141-Xdebug) : ![starts](https://img.shields.io/github/stars/n0m4d22/PoC-CVE-2015-10141-Xdebug.svg) ![forks](https://img.shields.io/github/forks/n0m4d22/PoC-CVE-2015-10141-Xdebug.svg)
@@ -116138,11 +116136,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
  A vulnerability has been found in j-nowak workout-organizer and classified as critical. This vulnerability affects unknown code. The manipulation leads to sql injection. The patch is identified as 13cd6c3d1210640bfdb39872b2bb3597aa991279. It is recommended to apply a patch to fix this issue. VDB-217714 is the identifier assigned to this vulnerability.
 
 - [https://github.com/andrenasx/CVE-2015-10034](https://github.com/andrenasx/CVE-2015-10034) : ![starts](https://img.shields.io/github/stars/andrenasx/CVE-2015-10034.svg) ![forks](https://img.shields.io/github/forks/andrenasx/CVE-2015-10034.svg)
-
-## CVE-2015-9499
- The Showbiz Pro plugin through 1.7.1 for WordPress has PHP code execution by uploading a .php file within a ZIP archive.
-
-- [https://github.com/Jonathan1010/CVE-2015-9499](https://github.com/Jonathan1010/CVE-2015-9499) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-9499.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-9499.svg)
 
 ## CVE-2015-9357
  The akismet plugin before 3.1.5 for WordPress has XSS.
@@ -116159,6 +116152,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/moften/CVE-2015-9251](https://github.com/moften/CVE-2015-9251) : ![starts](https://img.shields.io/github/stars/moften/CVE-2015-9251.svg) ![forks](https://img.shields.io/github/forks/moften/CVE-2015-9251.svg)
 
 - [https://github.com/rox-11/xss](https://github.com/rox-11/xss) : ![starts](https://img.shields.io/github/stars/rox-11/xss.svg) ![forks](https://img.shields.io/github/forks/rox-11/xss.svg)
+
+- [https://github.com/tukiyo/jquery-1.12.4-SecPatched.js](https://github.com/tukiyo/jquery-1.12.4-SecPatched.js) : ![starts](https://img.shields.io/github/stars/tukiyo/jquery-1.12.4-SecPatched.js.svg) ![forks](https://img.shields.io/github/forks/tukiyo/jquery-1.12.4-SecPatched.js.svg)
 
 ## CVE-2015-9238
  secure-compare 3.0.0 and below do not actually compare two strings properly. compare was actually comparing the first argument with itself, meaning the check passed for any two strings of the same length.
@@ -116242,8 +116237,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/G01d3nW01f/CVE-2015-8351](https://github.com/G01d3nW01f/CVE-2015-8351) : ![starts](https://img.shields.io/github/stars/G01d3nW01f/CVE-2015-8351.svg) ![forks](https://img.shields.io/github/forks/G01d3nW01f/CVE-2015-8351.svg)
 
 - [https://github.com/Philip-Otter/CVE-2015-8351_Otter_Remix](https://github.com/Philip-Otter/CVE-2015-8351_Otter_Remix) : ![starts](https://img.shields.io/github/stars/Philip-Otter/CVE-2015-8351_Otter_Remix.svg) ![forks](https://img.shields.io/github/forks/Philip-Otter/CVE-2015-8351_Otter_Remix.svg)
-
-- [https://github.com/Jonathan1010/CVE-2015-8351](https://github.com/Jonathan1010/CVE-2015-8351) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-8351.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-8351.svg)
 
 ## CVE-2015-8299
  Buffer overflow in the Group messages monitor (Falcon) in KNX ETS 4.1.5 (Build 3246) allows remote attackers to execute arbitrary code via a crafted KNXnet/IP UDP packet.
@@ -116345,13 +116338,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/ianxtianxt/CVE-2015-7501](https://github.com/ianxtianxt/CVE-2015-7501) : ![starts](https://img.shields.io/github/stars/ianxtianxt/CVE-2015-7501.svg) ![forks](https://img.shields.io/github/forks/ianxtianxt/CVE-2015-7501.svg)
 
-- [https://github.com/Jonathan1010/CVE-2015-7501](https://github.com/Jonathan1010/CVE-2015-7501) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7501.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7501.svg)
-
-## CVE-2015-7450
- Serialized-object interfaces in certain IBM analytics, business solutions, cognitive, IT infrastructure, and mobile and social products allow remote attackers to execute arbitrary commands via a crafted serialized Java object, related to the InvokerTransformer class in the Apache Commons Collections library.
-
-- [https://github.com/Jonathan1010/CVE-2015-7450](https://github.com/Jonathan1010/CVE-2015-7450) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-7450.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-7450.svg)
-
 ## CVE-2015-7297
  SQL injection vulnerability in Joomla! 3.2 before 3.4.4 allows remote attackers to execute arbitrary SQL commands via unspecified vectors, a different vulnerability than CVE-2015-7858.
 
@@ -116403,9 +116389,9 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/jimdiroffii/CVE-2015-6668](https://github.com/jimdiroffii/CVE-2015-6668) : ![starts](https://img.shields.io/github/stars/jimdiroffii/CVE-2015-6668.svg) ![forks](https://img.shields.io/github/forks/jimdiroffii/CVE-2015-6668.svg)
 
-- [https://github.com/nika0x38/CVE-2015-6668](https://github.com/nika0x38/CVE-2015-6668) : ![starts](https://img.shields.io/github/stars/nika0x38/CVE-2015-6668.svg) ![forks](https://img.shields.io/github/forks/nika0x38/CVE-2015-6668.svg)
-
 - [https://github.com/G01d3nW01f/CVE-2015-6668](https://github.com/G01d3nW01f/CVE-2015-6668) : ![starts](https://img.shields.io/github/stars/G01d3nW01f/CVE-2015-6668.svg) ![forks](https://img.shields.io/github/forks/G01d3nW01f/CVE-2015-6668.svg)
+
+- [https://github.com/nika0x38/CVE-2015-6668](https://github.com/nika0x38/CVE-2015-6668) : ![starts](https://img.shields.io/github/stars/nika0x38/CVE-2015-6668.svg) ![forks](https://img.shields.io/github/forks/nika0x38/CVE-2015-6668.svg)
 
 - [https://github.com/NoTrustedx/Job-Manager-Disclosure](https://github.com/NoTrustedx/Job-Manager-Disclosure) : ![starts](https://img.shields.io/github/stars/NoTrustedx/Job-Manager-Disclosure.svg) ![forks](https://img.shields.io/github/forks/NoTrustedx/Job-Manager-Disclosure.svg)
 
@@ -116642,11 +116628,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
  The PDF reader in Mozilla Firefox before 39.0.3, Firefox ESR 38.x before 38.1.1, and Firefox OS before 2.2 allows remote attackers to bypass the Same Origin Policy, and read arbitrary files or gain privileges, via vectors involving crafted JavaScript code and a native setter, as exploited in the wild in August 2015.
 
 - [https://github.com/vincd/CVE-2015-4495](https://github.com/vincd/CVE-2015-4495) : ![starts](https://img.shields.io/github/stars/vincd/CVE-2015-4495.svg) ![forks](https://img.shields.io/github/forks/vincd/CVE-2015-4495.svg)
-
-## CVE-2015-4455
- Unrestricted file upload vulnerability in includes/upload.php in the Aviary Image Editor Add-on For Gravity Forms plugin 3.0 beta for WordPress allows remote attackers to execute arbitrary code by uploading a file with an executable extension, then accessing it via a direct request to the file in wp-content/uploads/gform_aviary.
-
-- [https://github.com/Jonathan1010/CVE-2015-4455](https://github.com/Jonathan1010/CVE-2015-4455) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-4455.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-4455.svg)
 
 ## CVE-2015-4133
  Unrestricted file upload vulnerability in admin/scripts/FileUploader/php.php in the ReFlex Gallery plugin before 3.1.4 for WordPress allows remote attackers to execute arbitrary PHP code by uploading a file with a PHP extension, then accessing it via a direct request to the file in uploads/ directory.
@@ -117018,8 +116999,6 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/jshlbrd/cve_2015-1635](https://github.com/jshlbrd/cve_2015-1635) : ![starts](https://img.shields.io/github/stars/jshlbrd/cve_2015-1635.svg) ![forks](https://img.shields.io/github/forks/jshlbrd/cve_2015-1635.svg)
 
 - [https://github.com/u0pattern/Remove-IIS-RIIS](https://github.com/u0pattern/Remove-IIS-RIIS) : ![starts](https://img.shields.io/github/stars/u0pattern/Remove-IIS-RIIS.svg) ![forks](https://img.shields.io/github/forks/u0pattern/Remove-IIS-RIIS.svg)
-
-- [https://github.com/Jonathan1010/CVE-2015-1635](https://github.com/Jonathan1010/CVE-2015-1635) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2015-1635.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2015-1635.svg)
 
 - [https://github.com/h3x0v3rl0rd/CVE-2015-1635](https://github.com/h3x0v3rl0rd/CVE-2015-1635) : ![starts](https://img.shields.io/github/stars/h3x0v3rl0rd/CVE-2015-1635.svg) ![forks](https://img.shields.io/github/forks/h3x0v3rl0rd/CVE-2015-1635.svg)
 
