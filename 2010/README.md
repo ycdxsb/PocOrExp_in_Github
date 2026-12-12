@@ -3,11 +3,6 @@
 
 - [https://github.com/lem0nSec/CVE-2010-5301](https://github.com/lem0nSec/CVE-2010-5301) : ![starts](https://img.shields.io/github/stars/lem0nSec/CVE-2010-5301.svg) ![forks](https://img.shields.io/github/forks/lem0nSec/CVE-2010-5301.svg)
 
-## CVE-2010-5286
- Directory traversal vulnerability in Jstore (com_jstore) component for Joomla! allows remote attackers to read arbitrary files and possibly have unspecified other impact via a .. (dot dot) in the controller parameter to index.php.
-
-- [https://github.com/Jonathan1010/CVE-2010-5286](https://github.com/Jonathan1010/CVE-2010-5286) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-5286.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-5286.svg)
-
 ## CVE-2010-5230
  Multiple untrusted search path vulnerabilities in MicroStation 7.1 allow local users to gain privileges via a Trojan horse (1) mptools.dll, (2) baseman.dll, (3) wintab32.dll, or (4) wintab.dll file in the current working directory, as demonstrated by a directory that contains a .hln or .rdl file.  NOTE: some of these details are obtained from third party information.
 
@@ -32,11 +27,6 @@
  The Double.parseDouble method in Java Runtime Environment (JRE) in Oracle Java SE and Java for Business 6 Update 23 and earlier, 5.0 Update 27 and earlier, and 1.4.2_29 and earlier, as used in OpenJDK, Apache, JBossweb, and other products, allows remote attackers to cause a denial of service via a crafted string that triggers an infinite loop of estimations during conversion to a double-precision binary floating-point number, as demonstrated using 2.2250738585072012e-308.
 
 - [https://github.com/grzegorzblaszczyk/CVE-2010-4476-check](https://github.com/grzegorzblaszczyk/CVE-2010-4476-check) : ![starts](https://img.shields.io/github/stars/grzegorzblaszczyk/CVE-2010-4476-check.svg) ![forks](https://img.shields.io/github/forks/grzegorzblaszczyk/CVE-2010-4476-check.svg)
-
-## CVE-2010-4239
- Tiki Wiki CMS Groupware 5.2 has Local File Inclusion
-
-- [https://github.com/Jonathan1010/CVE-2010-4239](https://github.com/Jonathan1010/CVE-2010-4239) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-4239.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-4239.svg)
 
 ## CVE-2010-4231
  Directory traversal vulnerability in the web-based administration interface on the Camtron CMNC-200 Full HD IP Camera and TecVoz CMNC-200 Megapixel IP Camera with firmware 1.102A-008 allows remote attackers to read arbitrary files via a .. (dot dot) in the URI.
@@ -232,8 +222,6 @@
 - [https://github.com/gitcollect/jboss-autopwn](https://github.com/gitcollect/jboss-autopwn) : ![starts](https://img.shields.io/github/stars/gitcollect/jboss-autopwn.svg) ![forks](https://img.shields.io/github/forks/gitcollect/jboss-autopwn.svg)
 
 - [https://github.com/1872892142/jboss-autopwn-1](https://github.com/1872892142/jboss-autopwn-1) : ![starts](https://img.shields.io/github/stars/1872892142/jboss-autopwn-1.svg) ![forks](https://img.shields.io/github/forks/1872892142/jboss-autopwn-1.svg)
-
-- [https://github.com/Jonathan1010/CVE-2010-0738](https://github.com/Jonathan1010/CVE-2010-0738) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-0738.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-0738.svg)
 
 ## CVE-2010-0426
  sudo 1.6.x before 1.6.9p21 and 1.7.x before 1.7.2p4, when a pseudo-command is enabled, permits a match between the name of the pseudo-command and the name of an executable file in an arbitrary directory, which allows local users to gain privileges via a crafted executable file, as demonstrated by a file named sudoedit in a user's home directory.
