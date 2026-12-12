@@ -119342,9 +119342,9 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit](https://github.com/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit) : ![starts](https://img.shields.io/github/stars/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/Gill-Singh-A/vsFTP-2.3.4-Remote-Root-Shell-Exploit.svg)
 
-- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
-
 - [https://github.com/cybermads/CVE-2011-2523](https://github.com/cybermads/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/cybermads/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/cybermads/CVE-2011-2523.svg)
+
+- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
 
 - [https://github.com/krill-x7/CVE-2011-2523](https://github.com/krill-x7/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/krill-x7/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/krill-x7/CVE-2011-2523.svg)
 
@@ -119372,9 +119372,9 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/sug4r-wr41th/CVE-2011-2523](https://github.com/sug4r-wr41th/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/sug4r-wr41th/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/sug4r-wr41th/CVE-2011-2523.svg)
 
-- [https://github.com/0xSojalSec/CVE-2011-2523](https://github.com/0xSojalSec/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/CVE-2011-2523.svg)
-
 - [https://github.com/hklabCR/CVE-2011-2523](https://github.com/hklabCR/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/hklabCR/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/hklabCR/CVE-2011-2523.svg)
+
+- [https://github.com/0xSojalSec/CVE-2011-2523](https://github.com/0xSojalSec/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/CVE-2011-2523.svg)
 
 - [https://github.com/Gvln-S/CVE-2011-2523](https://github.com/Gvln-S/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gvln-S/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gvln-S/CVE-2011-2523.svg)
 
@@ -119390,9 +119390,9 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/IndiQuarks/vsftpd-cve-2011-2523-lab](https://github.com/IndiQuarks/vsftpd-cve-2011-2523-lab) : ![starts](https://img.shields.io/github/stars/IndiQuarks/vsftpd-cve-2011-2523-lab.svg) ![forks](https://img.shields.io/github/forks/IndiQuarks/vsftpd-cve-2011-2523-lab.svg)
 
-- [https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523](https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Chathura123git/ethical-hacking-CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Chathura123git/ethical-hacking-CVE-2011-2523.svg)
-
 - [https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit](https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit) : ![starts](https://img.shields.io/github/stars/brettsm/vsftpd2.3.4-backdoor-exploit.svg) ![forks](https://img.shields.io/github/forks/brettsm/vsftpd2.3.4-backdoor-exploit.svg)
+
+- [https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523](https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Chathura123git/ethical-hacking-CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Chathura123git/ethical-hacking-CVE-2011-2523.svg)
 
 - [https://github.com/jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab) : ![starts](https://img.shields.io/github/stars/jamesudu/-DSA-Cybersecurity-Lab.svg) ![forks](https://img.shields.io/github/forks/jamesudu/-DSA-Cybersecurity-Lab.svg)
 
@@ -119543,11 +119543,6 @@ Exploitation of this vulnerability requires that a user or application run or in
  The vsf_filename_passes_filter function in ls.c in vsftpd before 2.3.3 allows remote authenticated users to cause a denial of service (CPU consumption and process slot exhaustion) via crafted glob expressions in STAT commands in multiple FTP sessions, a different vulnerability than CVE-2010-2632.
 
 - [https://github.com/s3mPr1linux/CVE-2011-0762](https://github.com/s3mPr1linux/CVE-2011-0762) : ![starts](https://img.shields.io/github/stars/s3mPr1linux/CVE-2011-0762.svg) ![forks](https://img.shields.io/github/forks/s3mPr1linux/CVE-2011-0762.svg)
-
-## CVE-2011-0518
- Directory traversal vulnerability in core/lib/router.php in LotusCMS Fraise 3.0, when magic_quotes_gpc is disabled, allows remote attackers to include and execute arbitrary local files via the system parameter to index.php.
-
-- [https://github.com/Jonathan1010/CVE-2011-0518](https://github.com/Jonathan1010/CVE-2011-0518) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2011-0518.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2011-0518.svg)
 
 ## CVE-2011-0228
  The Data Security component in Apple iOS before 4.2.10 and 4.3.x before 4.3.5 does not check the basicConstraints parameter during validation of X.509 certificate chains, which allows man-in-the-middle attackers to spoof an SSL server by using a non-CA certificate to sign a certificate for an arbitrary domain.
