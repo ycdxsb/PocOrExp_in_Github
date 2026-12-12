@@ -100,6 +100,8 @@
 
 - [https://github.com/abdulsaabir/CVE-2007-2447](https://github.com/abdulsaabir/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/abdulsaabir/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/abdulsaabir/CVE-2007-2447.svg)
 
+- [https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447](https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447.svg)
+
 - [https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2](https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2) : ![starts](https://img.shields.io/github/stars/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg) ![forks](https://img.shields.io/github/forks/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg)
 
 - [https://github.com/Daviddoctor/Samba-CVE-2007-2447-Exploit-Username-Map-Script](https://github.com/Daviddoctor/Samba-CVE-2007-2447-Exploit-Username-Map-Script) : ![starts](https://img.shields.io/github/stars/Daviddoctor/Samba-CVE-2007-2447-Exploit-Username-Map-Script.svg) ![forks](https://img.shields.io/github/forks/Daviddoctor/Samba-CVE-2007-2447-Exploit-Username-Map-Script.svg)
@@ -110,27 +112,27 @@
 
 - [https://github.com/xlcc4096/exploit-CVE-2007-2447](https://github.com/xlcc4096/exploit-CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/xlcc4096/exploit-CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/xlcc4096/exploit-CVE-2007-2447.svg)
 
+- [https://github.com/Juantos/cve-2007-2447](https://github.com/Juantos/cve-2007-2447) : ![starts](https://img.shields.io/github/stars/Juantos/cve-2007-2447.svg) ![forks](https://img.shields.io/github/forks/Juantos/cve-2007-2447.svg)
+
 - [https://github.com/G01d3nW01f/CVE-2007-2447](https://github.com/G01d3nW01f/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/G01d3nW01f/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/G01d3nW01f/CVE-2007-2447.svg)
 
 - [https://github.com/foudadev/CVE-2007-2447](https://github.com/foudadev/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/foudadev/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/foudadev/CVE-2007-2447.svg)
 
-- [https://github.com/Juantos/cve-2007-2447](https://github.com/Juantos/cve-2007-2447) : ![starts](https://img.shields.io/github/stars/Juantos/cve-2007-2447.svg) ![forks](https://img.shields.io/github/forks/Juantos/cve-2007-2447.svg)
+- [https://github.com/testaross4/CVE-2007-2447](https://github.com/testaross4/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/testaross4/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/testaross4/CVE-2007-2447.svg)
 
 - [https://github.com/rushikesh-a-bhujbal/CVE-2007-2447](https://github.com/rushikesh-a-bhujbal/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/rushikesh-a-bhujbal/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/rushikesh-a-bhujbal/CVE-2007-2447.svg)
+
+- [https://github.com/nika0x38/CVE-2007-2447](https://github.com/nika0x38/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/nika0x38/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/nika0x38/CVE-2007-2447.svg)
 
 - [https://github.com/r3vpwnx/CVE-2007-2447](https://github.com/r3vpwnx/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/r3vpwnx/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/r3vpwnx/CVE-2007-2447.svg)
 
 - [https://github.com/0xKn/CVE-2007-2447](https://github.com/0xKn/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/0xKn/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/0xKn/CVE-2007-2447.svg)
 
-- [https://github.com/nika0x38/CVE-2007-2447](https://github.com/nika0x38/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/nika0x38/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/nika0x38/CVE-2007-2447.svg)
-
-- [https://github.com/testaross4/CVE-2007-2447](https://github.com/testaross4/CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/testaross4/CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/testaross4/CVE-2007-2447.svg)
-
 - [https://github.com/IamLucif3r/CVE-2007-2447-Exploit](https://github.com/IamLucif3r/CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/IamLucif3r/CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/IamLucif3r/CVE-2007-2447-Exploit.svg)
 
-- [https://github.com/elphon/CVE-2007-2447-Exploit](https://github.com/elphon/CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/elphon/CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/elphon/CVE-2007-2447-Exploit.svg)
-
 - [https://github.com/MikeRega7/CVE-2007-2447-RCE](https://github.com/MikeRega7/CVE-2007-2447-RCE) : ![starts](https://img.shields.io/github/stars/MikeRega7/CVE-2007-2447-RCE.svg) ![forks](https://img.shields.io/github/forks/MikeRega7/CVE-2007-2447-RCE.svg)
+
+- [https://github.com/elphon/CVE-2007-2447-Exploit](https://github.com/elphon/CVE-2007-2447-Exploit) : ![starts](https://img.shields.io/github/stars/elphon/CVE-2007-2447-Exploit.svg) ![forks](https://img.shields.io/github/forks/elphon/CVE-2007-2447-Exploit.svg)
 
 - [https://github.com/bdunlap9/CVE-2007-2447_python](https://github.com/bdunlap9/CVE-2007-2447_python) : ![starts](https://img.shields.io/github/stars/bdunlap9/CVE-2007-2447_python.svg) ![forks](https://img.shields.io/github/forks/bdunlap9/CVE-2007-2447_python.svg)
 
