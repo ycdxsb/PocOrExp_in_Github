@@ -104,9 +104,9 @@
 
 - [https://github.com/cybermads/CVE-2011-2523](https://github.com/cybermads/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/cybermads/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/cybermads/CVE-2011-2523.svg)
 
-- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
-
 - [https://github.com/krill-x7/CVE-2011-2523](https://github.com/krill-x7/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/krill-x7/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/krill-x7/CVE-2011-2523.svg)
+
+- [https://github.com/ByteForgeFr/CVE-2011-2523](https://github.com/ByteForgeFr/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/ByteForgeFr/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/ByteForgeFr/CVE-2011-2523.svg)
 
 - [https://github.com/secwitness/CVE-2011-2523-vsftpd-backdoor-analysis](https://github.com/secwitness/CVE-2011-2523-vsftpd-backdoor-analysis) : ![starts](https://img.shields.io/github/stars/secwitness/CVE-2011-2523-vsftpd-backdoor-analysis.svg) ![forks](https://img.shields.io/github/forks/secwitness/CVE-2011-2523-vsftpd-backdoor-analysis.svg)
 
@@ -124,21 +124,21 @@
 
 - [https://github.com/lghost256/vsftpd234-exploit](https://github.com/lghost256/vsftpd234-exploit) : ![starts](https://img.shields.io/github/stars/lghost256/vsftpd234-exploit.svg) ![forks](https://img.shields.io/github/forks/lghost256/vsftpd234-exploit.svg)
 
-- [https://github.com/Gr4ykt/CVE-2011-2523](https://github.com/Gr4ykt/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gr4ykt/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gr4ykt/CVE-2011-2523.svg)
-
 - [https://github.com/0xSojalSec/-CVE-2011-2523](https://github.com/0xSojalSec/-CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/-CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/-CVE-2011-2523.svg)
 
+- [https://github.com/Gr4ykt/CVE-2011-2523](https://github.com/Gr4ykt/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gr4ykt/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gr4ykt/CVE-2011-2523.svg)
+
 - [https://github.com/sug4r-wr41th/CVE-2011-2523](https://github.com/sug4r-wr41th/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/sug4r-wr41th/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/sug4r-wr41th/CVE-2011-2523.svg)
+
+- [https://github.com/hklabCR/CVE-2011-2523](https://github.com/hklabCR/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/hklabCR/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/hklabCR/CVE-2011-2523.svg)
 
 - [https://github.com/0xSojalSec/CVE-2011-2523](https://github.com/0xSojalSec/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/0xSojalSec/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/0xSojalSec/CVE-2011-2523.svg)
 
 - [https://github.com/Gvln-S/CVE-2011-2523](https://github.com/Gvln-S/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Gvln-S/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Gvln-S/CVE-2011-2523.svg)
 
-- [https://github.com/hklabCR/CVE-2011-2523](https://github.com/hklabCR/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/hklabCR/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/hklabCR/CVE-2011-2523.svg)
+- [https://github.com/rushikesh-a-bhujbal/CVE-2011-2523](https://github.com/rushikesh-a-bhujbal/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/rushikesh-a-bhujbal/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/rushikesh-a-bhujbal/CVE-2011-2523.svg)
 
 - [https://github.com/vaishnavucv/CVE-2011-2523](https://github.com/vaishnavucv/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/vaishnavucv/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/vaishnavucv/CVE-2011-2523.svg)
-
-- [https://github.com/rushikesh-a-bhujbal/CVE-2011-2523](https://github.com/rushikesh-a-bhujbal/CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/rushikesh-a-bhujbal/CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/rushikesh-a-bhujbal/CVE-2011-2523.svg)
 
 - [https://github.com/Tenor-Z/SmileySploit](https://github.com/Tenor-Z/SmileySploit) : ![starts](https://img.shields.io/github/stars/Tenor-Z/SmileySploit.svg) ![forks](https://img.shields.io/github/forks/Tenor-Z/SmileySploit.svg)
 
@@ -150,25 +150,25 @@
 
 - [https://github.com/IndiQuarks/vsftpd-cve-2011-2523-lab](https://github.com/IndiQuarks/vsftpd-cve-2011-2523-lab) : ![starts](https://img.shields.io/github/stars/IndiQuarks/vsftpd-cve-2011-2523-lab.svg) ![forks](https://img.shields.io/github/forks/IndiQuarks/vsftpd-cve-2011-2523-lab.svg)
 
-- [https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit](https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit) : ![starts](https://img.shields.io/github/stars/brettsm/vsftpd2.3.4-backdoor-exploit.svg) ![forks](https://img.shields.io/github/forks/brettsm/vsftpd2.3.4-backdoor-exploit.svg)
-
 - [https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523](https://github.com/Chathura123git/ethical-hacking-CVE-2011-2523) : ![starts](https://img.shields.io/github/stars/Chathura123git/ethical-hacking-CVE-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Chathura123git/ethical-hacking-CVE-2011-2523.svg)
+
+- [https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit](https://github.com/brettsm/vsftpd2.3.4-backdoor-exploit) : ![starts](https://img.shields.io/github/stars/brettsm/vsftpd2.3.4-backdoor-exploit.svg) ![forks](https://img.shields.io/github/forks/brettsm/vsftpd2.3.4-backdoor-exploit.svg)
 
 - [https://github.com/jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab) : ![starts](https://img.shields.io/github/stars/jamesudu/-DSA-Cybersecurity-Lab.svg) ![forks](https://img.shields.io/github/forks/jamesudu/-DSA-Cybersecurity-Lab.svg)
 
 - [https://github.com/Vijishanmugavel/metasploitable2-vsftpd-cve-2011-2523](https://github.com/Vijishanmugavel/metasploitable2-vsftpd-cve-2011-2523) : ![starts](https://img.shields.io/github/stars/Vijishanmugavel/metasploitable2-vsftpd-cve-2011-2523.svg) ![forks](https://img.shields.io/github/forks/Vijishanmugavel/metasploitable2-vsftpd-cve-2011-2523.svg)
 
-- [https://github.com/AnugiArrawwala/CVE-Research](https://github.com/AnugiArrawwala/CVE-Research) : ![starts](https://img.shields.io/github/stars/AnugiArrawwala/CVE-Research.svg) ![forks](https://img.shields.io/github/forks/AnugiArrawwala/CVE-Research.svg)
-
 - [https://github.com/alexojocyber/cve-2011-2523-vsftpd-validation-lab](https://github.com/alexojocyber/cve-2011-2523-vsftpd-validation-lab) : ![starts](https://img.shields.io/github/stars/alexojocyber/cve-2011-2523-vsftpd-validation-lab.svg) ![forks](https://img.shields.io/github/forks/alexojocyber/cve-2011-2523-vsftpd-validation-lab.svg)
+
+- [https://github.com/AnugiArrawwala/CVE-Research](https://github.com/AnugiArrawwala/CVE-Research) : ![starts](https://img.shields.io/github/stars/AnugiArrawwala/CVE-Research.svg) ![forks](https://img.shields.io/github/forks/AnugiArrawwala/CVE-Research.svg)
 
 - [https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor) : ![starts](https://img.shields.io/github/stars/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg) ![forks](https://img.shields.io/github/forks/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor.svg)
 
 - [https://github.com/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report](https://github.com/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report) : ![starts](https://img.shields.io/github/stars/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report.svg) ![forks](https://img.shields.io/github/forks/sonalisarkar-2003/FTP-vsFTPD-CVE-2011-2523-VAPT-Report.svg)
 
-- [https://github.com/Lychi3/vsftpd-backdoor](https://github.com/Lychi3/vsftpd-backdoor) : ![starts](https://img.shields.io/github/stars/Lychi3/vsftpd-backdoor.svg) ![forks](https://img.shields.io/github/forks/Lychi3/vsftpd-backdoor.svg)
-
 - [https://github.com/yagnikkrish/metasploitable-penetration-testing-lab](https://github.com/yagnikkrish/metasploitable-penetration-testing-lab) : ![starts](https://img.shields.io/github/stars/yagnikkrish/metasploitable-penetration-testing-lab.svg) ![forks](https://img.shields.io/github/forks/yagnikkrish/metasploitable-penetration-testing-lab.svg)
+
+- [https://github.com/Lychi3/vsftpd-backdoor](https://github.com/Lychi3/vsftpd-backdoor) : ![starts](https://img.shields.io/github/stars/Lychi3/vsftpd-backdoor.svg) ![forks](https://img.shields.io/github/forks/Lychi3/vsftpd-backdoor.svg)
 
 - [https://github.com/davidlares/vsftpd-exploitation](https://github.com/davidlares/vsftpd-exploitation) : ![starts](https://img.shields.io/github/stars/davidlares/vsftpd-exploitation.svg) ![forks](https://img.shields.io/github/forks/davidlares/vsftpd-exploitation.svg)
 
@@ -194,9 +194,9 @@
 
 - [https://github.com/IrsaAttiqueCyber/SystemVulnerabilityChecklist_Project4_Decodelabs](https://github.com/IrsaAttiqueCyber/SystemVulnerabilityChecklist_Project4_Decodelabs) : ![starts](https://img.shields.io/github/stars/IrsaAttiqueCyber/SystemVulnerabilityChecklist_Project4_Decodelabs.svg) ![forks](https://img.shields.io/github/forks/IrsaAttiqueCyber/SystemVulnerabilityChecklist_Project4_Decodelabs.svg)
 
-- [https://github.com/IvoAlbacete/Kali-Metasploitable](https://github.com/IvoAlbacete/Kali-Metasploitable) : ![starts](https://img.shields.io/github/stars/IvoAlbacete/Kali-Metasploitable.svg) ![forks](https://img.shields.io/github/forks/IvoAlbacete/Kali-Metasploitable.svg)
-
 - [https://github.com/rsakthikumar-cmd/metasploitable2-vsftpd-writeup](https://github.com/rsakthikumar-cmd/metasploitable2-vsftpd-writeup) : ![starts](https://img.shields.io/github/stars/rsakthikumar-cmd/metasploitable2-vsftpd-writeup.svg) ![forks](https://img.shields.io/github/forks/rsakthikumar-cmd/metasploitable2-vsftpd-writeup.svg)
+
+- [https://github.com/IvoAlbacete/Kali-Metasploitable](https://github.com/IvoAlbacete/Kali-Metasploitable) : ![starts](https://img.shields.io/github/stars/IvoAlbacete/Kali-Metasploitable.svg) ![forks](https://img.shields.io/github/forks/IvoAlbacete/Kali-Metasploitable.svg)
 
 - [https://github.com/Orevic21/wazuh-home-soc](https://github.com/Orevic21/wazuh-home-soc) : ![starts](https://img.shields.io/github/stars/Orevic21/wazuh-home-soc.svg) ![forks](https://img.shields.io/github/forks/Orevic21/wazuh-home-soc.svg)
 
@@ -237,8 +237,6 @@
 - [https://github.com/hajisthabegum/Exploiting-vsFTPd-2.3.4-Backdoor-Vulnerability-Ethical-Hacking-Lab-with-Metasploitable-2-Metasploit](https://github.com/hajisthabegum/Exploiting-vsFTPd-2.3.4-Backdoor-Vulnerability-Ethical-Hacking-Lab-with-Metasploitable-2-Metasploit) : ![starts](https://img.shields.io/github/stars/hajisthabegum/Exploiting-vsFTPd-2.3.4-Backdoor-Vulnerability-Ethical-Hacking-Lab-with-Metasploitable-2-Metasploit.svg) ![forks](https://img.shields.io/github/forks/hajisthabegum/Exploiting-vsFTPd-2.3.4-Backdoor-Vulnerability-Ethical-Hacking-Lab-with-Metasploitable-2-Metasploit.svg)
 
 - [https://github.com/emilebarnard242/pentest-metasploitable2](https://github.com/emilebarnard242/pentest-metasploitable2) : ![starts](https://img.shields.io/github/stars/emilebarnard242/pentest-metasploitable2.svg) ![forks](https://img.shields.io/github/forks/emilebarnard242/pentest-metasploitable2.svg)
-
-- [https://github.com/sagarjain0456/Metasploit-Project-using-KaliLinux-plus-Metasploitable2-VMs](https://github.com/sagarjain0456/Metasploit-Project-using-KaliLinux-plus-Metasploitable2-VMs) : ![starts](https://img.shields.io/github/stars/sagarjain0456/Metasploit-Project-using-KaliLinux-plus-Metasploitable2-VMs.svg) ![forks](https://img.shields.io/github/forks/sagarjain0456/Metasploit-Project-using-KaliLinux-plus-Metasploitable2-VMs.svg)
 
 ## CVE-2011-2461
  Cross-site scripting (XSS) vulnerability in the Adobe Flex SDK 3.x and 4.x before 4.6 allows remote attackers to inject arbitrary web script or HTML via vectors related to the loading of modules from different domains.
