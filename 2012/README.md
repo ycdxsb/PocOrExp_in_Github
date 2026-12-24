@@ -172,9 +172,9 @@
 
 - [https://github.com/elliotosama/CVE-2012-2982](https://github.com/elliotosama/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/elliotosama/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/elliotosama/CVE-2012-2982.svg)
 
-- [https://github.com/0xF331-D3AD/CVE-2012-2982](https://github.com/0xF331-D3AD/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/0xF331-D3AD/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/0xF331-D3AD/CVE-2012-2982.svg)
-
 - [https://github.com/wizardy0ga/CVE_2012-2982](https://github.com/wizardy0ga/CVE_2012-2982) : ![starts](https://img.shields.io/github/stars/wizardy0ga/CVE_2012-2982.svg) ![forks](https://img.shields.io/github/forks/wizardy0ga/CVE_2012-2982.svg)
+
+- [https://github.com/0xF331-D3AD/CVE-2012-2982](https://github.com/0xF331-D3AD/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/0xF331-D3AD/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/0xF331-D3AD/CVE-2012-2982.svg)
 
 - [https://github.com/CpyRe/CVE-2012-2982](https://github.com/CpyRe/CVE-2012-2982) : ![starts](https://img.shields.io/github/stars/CpyRe/CVE-2012-2982.svg) ![forks](https://img.shields.io/github/forks/CpyRe/CVE-2012-2982.svg)
 
@@ -283,6 +283,8 @@
 - [https://github.com/Jimmy01240397/CVE-2012-1823-Analyze](https://github.com/Jimmy01240397/CVE-2012-1823-Analyze) : ![starts](https://img.shields.io/github/stars/Jimmy01240397/CVE-2012-1823-Analyze.svg) ![forks](https://img.shields.io/github/forks/Jimmy01240397/CVE-2012-1823-Analyze.svg)
 
 - [https://github.com/tryj/CVE-2012-1823---PHP-CGI---RCE](https://github.com/tryj/CVE-2012-1823---PHP-CGI---RCE) : ![starts](https://img.shields.io/github/stars/tryj/CVE-2012-1823---PHP-CGI---RCE.svg) ![forks](https://img.shields.io/github/forks/tryj/CVE-2012-1823---PHP-CGI---RCE.svg)
+
+- [https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab](https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab) : ![starts](https://img.shields.io/github/stars/Benz0o0/cve-2012-1823-php-cgi-lab.svg) ![forks](https://img.shields.io/github/forks/Benz0o0/cve-2012-1823-php-cgi-lab.svg)
 
 - [https://github.com/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823](https://github.com/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823) : ![starts](https://img.shields.io/github/stars/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823.svg) ![forks](https://img.shields.io/github/forks/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823.svg)
 
