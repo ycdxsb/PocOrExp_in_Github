@@ -122950,6 +122950,11 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/mrclki/sockstress](https://github.com/mrclki/sockstress) : ![starts](https://img.shields.io/github/stars/mrclki/sockstress.svg) ![forks](https://img.shields.io/github/forks/mrclki/sockstress.svg)
 
+## CVE-2008-4309
+ Integer overflow in the netsnmp_create_subtree_cache function in agent/snmp_agent.c in net-snmp 5.4 before 5.4.2.1, 5.3 before 5.3.2.3, and 5.2 before 5.2.5.1 allows remote attackers to cause a denial of service (crash) via a crafted SNMP GETBULK request, which triggers a heap-based buffer overflow,  related to the number of responses or repeats.
+
+- [https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS](https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS) : ![starts](https://img.shields.io/github/stars/VictorAzariah/SNMP-GETBULK-Reflection-DDoS.svg) ![forks](https://img.shields.io/github/forks/VictorAzariah/SNMP-GETBULK-Reflection-DDoS.svg)
+
 ## CVE-2008-4250
  The Server service in Microsoft Windows 2000 SP4, XP SP2 and SP3, Server 2003 SP1 and SP2, Vista Gold and SP1, Server 2008, and 7 Pre-Beta allows remote attackers to execute arbitrary code via a crafted RPC request that triggers the overflow during path canonicalization, as exploited in the wild by Gimmiv.A in October 2008, aka "Server Service Vulnerability."
 
