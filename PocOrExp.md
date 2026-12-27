@@ -123302,6 +123302,8 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/zales2004/sunset-noontide-pentesting](https://github.com/zales2004/sunset-noontide-pentesting) : ![starts](https://img.shields.io/github/stars/zales2004/sunset-noontide-pentesting.svg) ![forks](https://img.shields.io/github/forks/zales2004/sunset-noontide-pentesting.svg)
 
+- [https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment](https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment) : ![starts](https://img.shields.io/github/stars/Panchakarla-Manideep/metasploitable2-vulnerability-assessment.svg) ![forks](https://img.shields.io/github/forks/Panchakarla-Manideep/metasploitable2-vulnerability-assessment.svg)
+
 - [https://github.com/Nyabayo/flatiron-pentest-nmap-enum4linux-smb-ftp-samba-metasploitable2-kali-healthcare-report](https://github.com/Nyabayo/flatiron-pentest-nmap-enum4linux-smb-ftp-samba-metasploitable2-kali-healthcare-report) : ![starts](https://img.shields.io/github/stars/Nyabayo/flatiron-pentest-nmap-enum4linux-smb-ftp-samba-metasploitable2-kali-healthcare-report.svg) ![forks](https://img.shields.io/github/forks/Nyabayo/flatiron-pentest-nmap-enum4linux-smb-ftp-samba-metasploitable2-kali-healthcare-report.svg)
 
 ## CVE-2010-2039
